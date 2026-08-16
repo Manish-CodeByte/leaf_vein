@@ -1,0 +1,4 @@
+model,training_method,test_accuracy,precision_macro,recall_macro,f1_macro
+Original MobileNetV2,Baseline PyTorch,1.0,1.0,1.0,1.0
+Augmented MobileNetV2,Augmented PyTorch,1.0,1.0,1.0,1.0
+Feature-Based ML,Random Forest (Model A),1.0,1.0,1.0,1.0

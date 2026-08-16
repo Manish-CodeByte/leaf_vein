@@ -1,0 +1,16 @@
+image_path,true_species,true_health
+dataset/real_world_test/real_healthy_01.jpg,healthy,healthy
+dataset/real_world_test/real_healthy_02.jpg,healthy,healthy
+dataset/real_world_test/real_healthy_03.jpg,healthy,healthy
+dataset/real_world_test/real_healthy_04.jpg,healthy,healthy
+dataset/real_world_test/real_pale_01.jpg,healthy,pale
+dataset/real_world_test/real_pale_02.jpg,healthy,pale
+dataset/real_world_test/real_pale_03.jpg,healthy,pale
+dataset/real_world_test/real_pale_04.jpg,healthy,pale
+dataset/real_world_test/real_dried_01.jpg,healthy,dried
+dataset/real_world_test/real_dried_02.jpg,healthy,dried
+dataset/real_world_test/real_dried_03.jpg,healthy,dried
+dataset/real_world_test/real_dried_04.jpg,healthy,dried
+dataset/real_world_test/real_non_hibiscus_01.jpg,non_hibiscus,N/A
+dataset/real_world_test/real_non_hibiscus_02.jpg,non_hibiscus,N/A
+dataset/real_world_test/real_non_hibiscus_03.jpg,non_hibiscus,N/A

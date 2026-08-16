@@ -1,0 +1,16 @@
+image_path,true_species,ground_truth,stage1_prediction,stage1_confidence,Model_A_prediction,Model_A_confidence,Model_B_prediction,Model_B_confidence,Model_C_prediction,Model_C_confidence
+dataset/real_world_test/real_healthy_01.jpg,healthy,healthy,hibiscus,0.64,healthy,0.81,healthy,0.7,healthy,0.74
+dataset/real_world_test/real_healthy_02.jpg,healthy,healthy,hibiscus,0.62,healthy,0.77,healthy,0.77,healthy,0.74
+dataset/real_world_test/real_healthy_03.jpg,healthy,healthy,hibiscus,0.98,healthy,0.81,healthy,0.72,healthy,0.75
+dataset/real_world_test/real_healthy_04.jpg,healthy,healthy,hibiscus,0.54,healthy,0.78,healthy,0.77,healthy,0.74
+dataset/real_world_test/real_pale_01.jpg,healthy,pale,hibiscus,0.8,pale,0.69,pale,0.69,pale,0.76
+dataset/real_world_test/real_pale_02.jpg,healthy,pale,hibiscus,0.58,pale,0.82,pale,0.85,pale,0.87
+dataset/real_world_test/real_pale_03.jpg,healthy,pale,hibiscus,0.46,pale,0.72,pale,0.72,pale,0.78
+dataset/real_world_test/real_pale_04.jpg,healthy,pale,hibiscus,0.66,pale,0.78,pale,0.75,pale,0.85
+dataset/real_world_test/real_dried_01.jpg,healthy,dried,non_hibiscus,0.16,non_hibiscus,,non_hibiscus,,non_hibiscus,
+dataset/real_world_test/real_dried_02.jpg,healthy,dried,hibiscus,0.56,dried,0.8,dried,0.81,dried,0.82
+dataset/real_world_test/real_dried_03.jpg,healthy,dried,non_hibiscus,0.2111,non_hibiscus,,non_hibiscus,,non_hibiscus,
+dataset/real_world_test/real_dried_04.jpg,healthy,dried,hibiscus,0.56,dried,0.93,dried,0.99,dried,0.91
+dataset/real_world_test/real_non_hibiscus_01.jpg,non_hibiscus,non_hibiscus,hibiscus,0.5111,dried,0.42,dried,0.52,dried,0.54
+dataset/real_world_test/real_non_hibiscus_02.jpg,non_hibiscus,non_hibiscus,non_hibiscus,0.0711,non_hibiscus,,non_hibiscus,,non_hibiscus,
+dataset/real_world_test/real_non_hibiscus_03.jpg,non_hibiscus,non_hibiscus,hibiscus,0.5311,dried,0.41,dried,0.48,dried,0.52

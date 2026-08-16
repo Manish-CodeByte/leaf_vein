@@ -1,0 +1,4 @@
+model,stage2_accepted_hibiscus_accuracy,stage2_macro_precision,stage2_macro_recall,stage2_macro_f1,end_to_end_accuracy,end_to_end_macro_precision,end_to_end_macro_recall,end_to_end_macro_f1
+Original MobileNetV2,1.0,1.0,1.0,1.0,0.7333,0.7083,0.7083,0.7083
+Augmented MobileNetV2,1.0,1.0,1.0,1.0,0.7333,0.7083,0.7083,0.7083
+Feature-Based ML,1.0,1.0,1.0,1.0,0.7333,0.7083,0.7083,0.7083

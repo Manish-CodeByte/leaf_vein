@@ -1,0 +1,4 @@
+model,feature_configuration,test_accuracy,test_precision_macro,test_recall_macro,test_f1_macro
+RandomForest,Model_A (Shape + Colour + Texture),1.0,1.0,1.0,1.0
+RandomForest,Model_B (Shape + Colour + Texture + Vein),1.0,1.0,1.0,1.0
+RandomForest,Model_C (Full 47 Features),1.0,1.0,1.0,1.0

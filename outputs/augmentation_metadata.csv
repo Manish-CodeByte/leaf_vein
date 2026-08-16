@@ -1,0 +1,271 @@
+original_image,augmented_image,class,transformations_applied,random_seed
+healthy_train_01.jpg,healthy_train_01_aug_001.jpg,healthy,"hflip, rot=-12.3deg, scale=1.07, shift=(14.8,-16.2), contrast=0.93, brightness=12.1",350295
+healthy_train_01.jpg,healthy_train_01_aug_002.jpg,healthy,"rot=14.4deg, scale=1.04, shift=(-5.6,11.7), contrast=0.93, brightness=-14.5",358214
+healthy_train_01.jpg,healthy_train_01_aug_003.jpg,healthy,"hflip, rot=3.7deg, scale=0.95, shift=(-8.8,17.1), contrast=0.99, brightness=13.8",366133
+healthy_train_01.jpg,healthy_train_01_aug_004.jpg,healthy,"hflip, rot=-6.7deg, scale=0.94, shift=(-3.7,-7.5), contrast=0.95, brightness=1.4",374052
+healthy_train_01.jpg,healthy_train_01_aug_005.jpg,healthy,"rot=6.1deg, scale=0.92, shift=(-12.9,10.9), contrast=0.97, brightness=1.3",381971
+healthy_train_02.jpg,healthy_train_02_aug_001.jpg,healthy,"hflip, rot=15.3deg, scale=0.99, shift=(-3.4,-14.1), contrast=1.04, brightness=5.0",403700
+healthy_train_02.jpg,healthy_train_02_aug_002.jpg,healthy,"hflip, vflip, rot=4.0deg, scale=1.01, shift=(-15.2,-8.5), contrast=0.98, brightness=3.8",411619
+healthy_train_02.jpg,healthy_train_02_aug_003.jpg,healthy,"hflip, rot=-9.1deg, scale=1.02, shift=(9.7,-14.3), contrast=1.04, brightness=-2.4",419538
+healthy_train_02.jpg,healthy_train_02_aug_004.jpg,healthy,"rot=16.9deg, scale=1.07, shift=(-3.5,-2.2), contrast=1.03, brightness=11.8",427457
+healthy_train_02.jpg,healthy_train_02_aug_005.jpg,healthy,"hflip, rot=-9.1deg, scale=1.05, shift=(12.1,-12.8), contrast=1.04, brightness=0.4",435376
+healthy_train_03.jpg,healthy_train_03_aug_001.jpg,healthy,"rot=2.9deg, scale=1.09, shift=(-13.4,13.3), contrast=0.99, brightness=0.7",131017
+healthy_train_03.jpg,healthy_train_03_aug_002.jpg,healthy,"hflip, rot=19.9deg, scale=1.05, shift=(15.3,-1.1), contrast=0.94, brightness=3.4",138936
+healthy_train_03.jpg,healthy_train_03_aug_003.jpg,healthy,"hflip, vflip, rot=-4.7deg, scale=0.92, shift=(7.7,-14.8), contrast=1.04, brightness=14.6",146855
+healthy_train_03.jpg,healthy_train_03_aug_004.jpg,healthy,"hflip, vflip, rot=13.7deg, scale=0.93, shift=(0.2,-2.6), contrast=0.99, brightness=2.8",154774
+healthy_train_03.jpg,healthy_train_03_aug_005.jpg,healthy,"hflip, vflip, rot=24.3deg, scale=0.98, shift=(-15.8,1.0), contrast=0.95, brightness=-8.6",162693
+healthy_train_04.jpg,healthy_train_04_aug_001.jpg,healthy,"vflip, rot=5.5deg, scale=1.01, shift=(-12.8,-9.3), contrast=1.00, brightness=14.0",347945
+healthy_train_04.jpg,healthy_train_04_aug_002.jpg,healthy,"rot=23.6deg, scale=1.05, shift=(-16.1,16.8), contrast=0.94, brightness=11.8",355864
+healthy_train_04.jpg,healthy_train_04_aug_003.jpg,healthy,"hflip, rot=-6.0deg, scale=1.04, shift=(-4.0,-6.9), contrast=1.04, brightness=-6.0",363783
+healthy_train_04.jpg,healthy_train_04_aug_004.jpg,healthy,"rot=-5.3deg, scale=0.90, shift=(11.1,17.7), contrast=0.96, brightness=-9.5",371702
+healthy_train_04.jpg,healthy_train_04_aug_005.jpg,healthy,"vflip, rot=10.7deg, scale=1.03, shift=(9.6,5.0), contrast=0.92, brightness=-9.7",379621
+healthy_train_05.jpg,healthy_train_05_aug_001.jpg,healthy,"hflip, rot=-9.7deg, scale=1.04, shift=(-15.3,9.5), contrast=1.00, brightness=14.8",496710
+healthy_train_05.jpg,healthy_train_05_aug_002.jpg,healthy,"hflip, rot=-22.2deg, scale=0.92, shift=(16.5,1.0), contrast=0.93, brightness=1.9",504629
+healthy_train_05.jpg,healthy_train_05_aug_003.jpg,healthy,"rot=-0.3deg, scale=0.92, shift=(11.0,3.9), contrast=0.97, brightness=-1.9",512548
+healthy_train_05.jpg,healthy_train_05_aug_004.jpg,healthy,"hflip, vflip, rot=4.8deg, scale=0.96, shift=(-7.8,9.2), contrast=0.93, brightness=0.0",520467
+healthy_train_05.jpg,healthy_train_05_aug_005.jpg,healthy,"hflip, rot=3.2deg, scale=1.10, shift=(2.8,5.0), contrast=1.05, brightness=14.9",528386
+healthy_train_06.jpg,healthy_train_06_aug_001.jpg,healthy,"rot=-0.2deg, scale=1.01, shift=(-7.3,9.1), contrast=0.99, brightness=-13.2",917778
+healthy_train_06.jpg,healthy_train_06_aug_002.jpg,healthy,"rot=-0.4deg, scale=0.91, shift=(-8.1,-10.4), contrast=1.01, brightness=-1.8",925697
+healthy_train_06.jpg,healthy_train_06_aug_003.jpg,healthy,"vflip, rot=-1.0deg, scale=0.92, shift=(15.3,-4.4), contrast=1.05, brightness=-13.7",933616
+healthy_train_06.jpg,healthy_train_06_aug_004.jpg,healthy,"rot=21.1deg, scale=0.94, shift=(-13.4,17.7), contrast=1.00, brightness=-9.8",941535
+healthy_train_06.jpg,healthy_train_06_aug_005.jpg,healthy,"hflip, vflip, rot=3.3deg, scale=0.97, shift=(-1.3,-5.3), contrast=1.03, brightness=7.5",949454
+healthy_train_07.jpg,healthy_train_07_aug_001.jpg,healthy,"rot=10.0deg, scale=0.91, shift=(8.4,12.7), contrast=1.01, brightness=7.9",166214
+healthy_train_07.jpg,healthy_train_07_aug_002.jpg,healthy,"rot=-6.8deg, scale=0.98, shift=(16.3,-7.8), contrast=0.93, brightness=14.4",174133
+healthy_train_07.jpg,healthy_train_07_aug_003.jpg,healthy,"rot=-12.9deg, scale=0.92, shift=(14.7,1.1), contrast=0.95, brightness=12.8",182052
+healthy_train_07.jpg,healthy_train_07_aug_004.jpg,healthy,"hflip, vflip, rot=-6.6deg, scale=1.05, shift=(6.5,15.8), contrast=0.99, brightness=2.3",189971
+healthy_train_07.jpg,healthy_train_07_aug_005.jpg,healthy,"rot=-0.7deg, scale=1.01, shift=(-0.3,10.2), contrast=0.94, brightness=-10.9",197890
+healthy_train_08.jpg,healthy_train_08_aug_001.jpg,healthy,"vflip, rot=-17.5deg, scale=1.01, shift=(-4.5,-2.8), contrast=0.93, brightness=1.5",71309
+healthy_train_08.jpg,healthy_train_08_aug_002.jpg,healthy,"hflip, rot=1.6deg, scale=1.02, shift=(-16.8,-17.7), contrast=0.95, brightness=13.9",79228
+healthy_train_08.jpg,healthy_train_08_aug_003.jpg,healthy,"rot=-17.1deg, scale=1.04, shift=(-9.9,-12.9), contrast=0.95, brightness=13.7",87147
+healthy_train_08.jpg,healthy_train_08_aug_004.jpg,healthy,"vflip, rot=7.0deg, scale=1.00, shift=(-10.4,12.2), contrast=1.00, brightness=15.0",95066
+healthy_train_08.jpg,healthy_train_08_aug_005.jpg,healthy,"hflip, rot=-11.3deg, scale=0.95, shift=(-8.1,5.9), contrast=0.93, brightness=2.3",102985
+healthy_train_09.jpg,healthy_train_09_aug_001.jpg,healthy,"hflip, rot=23.1deg, scale=1.01, shift=(7.4,6.8), contrast=1.04, brightness=4.5",773725
+healthy_train_09.jpg,healthy_train_09_aug_002.jpg,healthy,"hflip, rot=17.5deg, scale=1.02, shift=(-11.5,-7.6), contrast=1.02, brightness=14.1",781644
+healthy_train_09.jpg,healthy_train_09_aug_003.jpg,healthy,"hflip, vflip, rot=24.6deg, scale=1.07, shift=(-8.2,-8.8), contrast=0.93, brightness=-1.9",789563
+healthy_train_09.jpg,healthy_train_09_aug_004.jpg,healthy,"vflip, rot=-15.4deg, scale=0.96, shift=(-12.2,-1.6), contrast=0.96, brightness=0.6",797482
+healthy_train_09.jpg,healthy_train_09_aug_005.jpg,healthy,"rot=18.3deg, scale=0.92, shift=(-2.4,-12.0), contrast=0.98, brightness=7.6",805401
+healthy_train_10.jpg,healthy_train_10_aug_001.jpg,healthy,"hflip, rot=4.9deg, scale=1.06, shift=(-0.9,10.7), contrast=1.02, brightness=6.8",289812
+healthy_train_10.jpg,healthy_train_10_aug_002.jpg,healthy,"rot=-8.4deg, scale=1.07, shift=(-5.2,-2.2), contrast=1.00, brightness=-13.7",297731
+healthy_train_10.jpg,healthy_train_10_aug_003.jpg,healthy,"vflip, rot=3.3deg, scale=1.07, shift=(9.1,-14.4), contrast=1.02, brightness=-6.0",305650
+healthy_train_10.jpg,healthy_train_10_aug_004.jpg,healthy,"hflip, rot=20.5deg, scale=1.08, shift=(-0.2,-8.8), contrast=1.01, brightness=-4.3",313569
+healthy_train_10.jpg,healthy_train_10_aug_005.jpg,healthy,"rot=-16.0deg, scale=1.04, shift=(9.9,16.7), contrast=1.05, brightness=-14.5",321488
+healthy_train_11.jpg,healthy_train_11_aug_001.jpg,healthy,"rot=-19.3deg, scale=0.95, shift=(14.6,4.9), contrast=0.97, brightness=9.3",689357
+healthy_train_11.jpg,healthy_train_11_aug_002.jpg,healthy,"rot=-2.9deg, scale=1.06, shift=(-0.6,-2.1), contrast=1.00, brightness=13.0",697276
+healthy_train_11.jpg,healthy_train_11_aug_003.jpg,healthy,"vflip, rot=23.6deg, scale=1.06, shift=(-7.8,-2.1), contrast=0.99, brightness=8.1",705195
+healthy_train_11.jpg,healthy_train_11_aug_004.jpg,healthy,"hflip, rot=-20.3deg, scale=1.05, shift=(-4.3,3.8), contrast=1.04, brightness=-3.1",713114
+healthy_train_11.jpg,healthy_train_11_aug_005.jpg,healthy,"hflip, rot=-11.6deg, scale=1.09, shift=(1.1,0.9), contrast=1.05, brightness=-13.3",721033
+healthy_train_12.jpg,healthy_train_12_aug_001.jpg,healthy,"hflip, vflip, rot=7.9deg, scale=1.01, shift=(-1.4,-2.9), contrast=1.08, brightness=6.7",500138
+healthy_train_12.jpg,healthy_train_12_aug_002.jpg,healthy,"hflip, vflip, rot=-8.0deg, scale=1.09, shift=(-13.5,-14.2), contrast=1.04, brightness=9.1",508057
+healthy_train_12.jpg,healthy_train_12_aug_003.jpg,healthy,"rot=19.8deg, scale=1.09, shift=(1.6,6.5), contrast=1.00, brightness=-12.1",515976
+healthy_train_12.jpg,healthy_train_12_aug_004.jpg,healthy,"rot=19.7deg, scale=0.90, shift=(-2.6,0.1), contrast=0.92, brightness=10.7",523895
+healthy_train_12.jpg,healthy_train_12_aug_005.jpg,healthy,"hflip, rot=-5.3deg, scale=1.07, shift=(-17.9,9.9), contrast=1.01, brightness=-13.5",531814
+healthy_train_13.jpg,healthy_train_13_aug_001.jpg,healthy,"hflip, rot=6.2deg, scale=1.03, shift=(9.8,3.5), contrast=0.93, brightness=7.3",267245
+healthy_train_13.jpg,healthy_train_13_aug_002.jpg,healthy,"rot=13.9deg, scale=0.94, shift=(-6.4,17.0), contrast=1.00, brightness=-0.5",275164
+healthy_train_13.jpg,healthy_train_13_aug_003.jpg,healthy,"vflip, rot=-9.4deg, scale=1.07, shift=(3.6,-0.7), contrast=1.00, brightness=5.6",283083
+healthy_train_13.jpg,healthy_train_13_aug_004.jpg,healthy,"hflip, rot=-15.5deg, scale=0.99, shift=(-13.7,16.4), contrast=1.05, brightness=-6.2",291002
+healthy_train_13.jpg,healthy_train_13_aug_005.jpg,healthy,"rot=6.5deg, scale=1.00, shift=(4.7,-6.8), contrast=0.99, brightness=-1.9",298921
+healthy_train_14.jpg,healthy_train_14_aug_001.jpg,healthy,"vflip, rot=-1.0deg, scale=1.05, shift=(8.6,-14.3), contrast=0.96, brightness=-2.6",13492
+healthy_train_14.jpg,healthy_train_14_aug_002.jpg,healthy,"vflip, rot=-1.3deg, scale=1.07, shift=(3.5,-3.6), contrast=1.00, brightness=-11.8",21411
+healthy_train_14.jpg,healthy_train_14_aug_003.jpg,healthy,"rot=14.8deg, scale=1.06, shift=(11.4,4.8), contrast=1.05, brightness=-13.9",29330
+healthy_train_14.jpg,healthy_train_14_aug_004.jpg,healthy,"rot=-3.5deg, scale=0.95, shift=(-6.8,-14.4), contrast=0.93, brightness=-9.3",37249
+healthy_train_14.jpg,healthy_train_14_aug_005.jpg,healthy,"hflip, vflip, rot=14.3deg, scale=1.10, shift=(17.3,-14.9), contrast=0.94, brightness=8.7",45168
+healthy_train_15.jpg,healthy_train_15_aug_001.jpg,healthy,"hflip, rot=-11.6deg, scale=0.92, shift=(16.2,-9.1), contrast=1.01, brightness=2.9",246317
+healthy_train_15.jpg,healthy_train_15_aug_002.jpg,healthy,"rot=-21.2deg, scale=0.93, shift=(11.3,-7.9), contrast=1.04, brightness=5.4",254236
+healthy_train_15.jpg,healthy_train_15_aug_003.jpg,healthy,"rot=-7.2deg, scale=0.90, shift=(0.7,3.1), contrast=1.00, brightness=-5.7",262155
+healthy_train_15.jpg,healthy_train_15_aug_004.jpg,healthy,"rot=-17.5deg, scale=1.08, shift=(2.9,-0.0), contrast=1.05, brightness=-2.6",270074
+healthy_train_15.jpg,healthy_train_15_aug_005.jpg,healthy,"rot=-22.0deg, scale=1.09, shift=(-6.9,13.8), contrast=0.93, brightness=-0.7",277993
+healthy_train_16.jpg,healthy_train_16_aug_001.jpg,healthy,"hflip, vflip, rot=1.2deg, scale=1.02, shift=(1.8,-6.8), contrast=1.08, brightness=-6.6",376175
+healthy_train_16.jpg,healthy_train_16_aug_002.jpg,healthy,"hflip, vflip, rot=10.0deg, scale=1.08, shift=(-5.4,-17.2), contrast=0.97, brightness=5.8",384094
+healthy_train_16.jpg,healthy_train_16_aug_003.jpg,healthy,"hflip, vflip, rot=-16.6deg, scale=0.98, shift=(0.3,-4.6), contrast=1.02, brightness=4.9",392013
+healthy_train_16.jpg,healthy_train_16_aug_004.jpg,healthy,"hflip, rot=14.7deg, scale=0.95, shift=(-2.7,16.3), contrast=1.02, brightness=-14.3",399932
+healthy_train_16.jpg,healthy_train_16_aug_005.jpg,healthy,"vflip, rot=7.1deg, scale=1.05, shift=(14.3,-1.1), contrast=0.97, brightness=14.5",407851
+healthy_train_17.jpg,healthy_train_17_aug_001.jpg,healthy,"hflip, rot=4.5deg, scale=0.99, shift=(1.6,-8.5), contrast=0.95, brightness=11.5",164486
+healthy_train_17.jpg,healthy_train_17_aug_002.jpg,healthy,"hflip, rot=19.4deg, scale=1.07, shift=(13.9,4.8), contrast=1.03, brightness=0.4",172405
+healthy_train_17.jpg,healthy_train_17_aug_003.jpg,healthy,"hflip, rot=8.3deg, scale=0.97, shift=(14.6,-2.8), contrast=0.93, brightness=-8.8",180324
+healthy_train_17.jpg,healthy_train_17_aug_004.jpg,healthy,"hflip, rot=-17.3deg, scale=0.94, shift=(-4.6,1.9), contrast=0.96, brightness=-9.8",188243
+healthy_train_17.jpg,healthy_train_17_aug_005.jpg,healthy,"vflip, rot=20.1deg, scale=0.98, shift=(-13.0,4.7), contrast=0.96, brightness=11.2",196162
+healthy_train_18.jpg,healthy_train_18_aug_001.jpg,healthy,"hflip, rot=-19.3deg, scale=1.06, shift=(-3.2,-0.4), contrast=1.08, brightness=11.9",28271
+healthy_train_18.jpg,healthy_train_18_aug_002.jpg,healthy,"vflip, rot=12.5deg, scale=0.91, shift=(-5.9,3.0), contrast=1.00, brightness=4.9",36190
+healthy_train_18.jpg,healthy_train_18_aug_003.jpg,healthy,"hflip, vflip, rot=-4.7deg, scale=0.91, shift=(2.4,-6.2), contrast=1.01, brightness=5.9",44109
+healthy_train_18.jpg,healthy_train_18_aug_004.jpg,healthy,"hflip, rot=-13.8deg, scale=1.02, shift=(9.2,-15.3), contrast=1.06, brightness=0.3",52028
+healthy_train_18.jpg,healthy_train_18_aug_005.jpg,healthy,"hflip, rot=-15.1deg, scale=0.91, shift=(-2.1,13.4), contrast=0.99, brightness=-5.1",59947
+pale_train_01.jpg,pale_train_01_aug_001.jpg,pale,"vflip, rot=-15.8deg, scale=1.00, shift=(-6.7,17.5), contrast=0.92, brightness=1.1",868033
+pale_train_01.jpg,pale_train_01_aug_002.jpg,pale,"rot=-17.9deg, scale=1.03, shift=(-1.3,-15.2), contrast=1.04, brightness=14.5",875952
+pale_train_01.jpg,pale_train_01_aug_003.jpg,pale,"vflip, rot=17.2deg, scale=1.10, shift=(4.8,-7.0), contrast=1.07, brightness=0.5",883871
+pale_train_01.jpg,pale_train_01_aug_004.jpg,pale,"hflip, vflip, rot=-2.5deg, scale=0.99, shift=(-11.3,15.9), contrast=1.04, brightness=-6.8",891790
+pale_train_01.jpg,pale_train_01_aug_005.jpg,pale,"rot=-14.3deg, scale=1.05, shift=(7.1,5.0), contrast=1.03, brightness=4.5",899709
+pale_train_02.jpg,pale_train_02_aug_001.jpg,pale,"vflip, rot=-16.9deg, scale=1.08, shift=(-6.0,-13.3), contrast=1.01, brightness=11.7",677361
+pale_train_02.jpg,pale_train_02_aug_002.jpg,pale,"hflip, rot=-24.9deg, scale=1.10, shift=(-0.1,-1.7), contrast=1.04, brightness=14.4",685280
+pale_train_02.jpg,pale_train_02_aug_003.jpg,pale,"hflip, rot=-2.8deg, scale=0.95, shift=(-5.3,-10.1), contrast=1.04, brightness=-9.1",693199
+pale_train_02.jpg,pale_train_02_aug_004.jpg,pale,"hflip, rot=4.7deg, scale=0.93, shift=(-7.0,-15.1), contrast=1.00, brightness=2.3",701118
+pale_train_02.jpg,pale_train_02_aug_005.jpg,pale,"hflip, vflip, rot=10.7deg, scale=1.05, shift=(-14.7,-0.5), contrast=0.93, brightness=3.4",709037
+pale_train_03.jpg,pale_train_03_aug_001.jpg,pale,"hflip, rot=-11.4deg, scale=1.06, shift=(1.1,5.6), contrast=0.98, brightness=9.9",194606
+pale_train_03.jpg,pale_train_03_aug_002.jpg,pale,"rot=-17.1deg, scale=0.91, shift=(5.2,17.3), contrast=1.02, brightness=4.2",202525
+pale_train_03.jpg,pale_train_03_aug_003.jpg,pale,"rot=18.3deg, scale=0.96, shift=(1.1,0.2), contrast=0.94, brightness=14.2",210444
+pale_train_03.jpg,pale_train_03_aug_004.jpg,pale,"hflip, rot=20.1deg, scale=1.04, shift=(-11.6,13.4), contrast=1.06, brightness=-7.0",218363
+pale_train_03.jpg,pale_train_03_aug_005.jpg,pale,"rot=5.8deg, scale=0.94, shift=(10.2,-6.0), contrast=0.97, brightness=1.6",226282
+pale_train_04.jpg,pale_train_04_aug_001.jpg,pale,"rot=-1.1deg, scale=0.91, shift=(-1.5,1.9), contrast=1.03, brightness=-7.7",640775
+pale_train_04.jpg,pale_train_04_aug_002.jpg,pale,"rot=13.4deg, scale=0.95, shift=(14.4,-12.2), contrast=1.07, brightness=10.3",648694
+pale_train_04.jpg,pale_train_04_aug_003.jpg,pale,"vflip, rot=-23.3deg, scale=1.08, shift=(-5.7,15.2), contrast=1.06, brightness=5.0",656613
+pale_train_04.jpg,pale_train_04_aug_004.jpg,pale,"vflip, rot=21.4deg, scale=0.98, shift=(6.4,-3.1), contrast=1.05, brightness=-6.3",664532
+pale_train_04.jpg,pale_train_04_aug_005.jpg,pale,"rot=24.4deg, scale=1.08, shift=(-13.9,10.1), contrast=0.93, brightness=-13.1",672451
+pale_train_05.jpg,pale_train_05_aug_001.jpg,pale,"hflip, rot=-1.0deg, scale=1.02, shift=(-1.0,-6.1), contrast=1.01, brightness=5.9",879474
+pale_train_05.jpg,pale_train_05_aug_002.jpg,pale,"hflip, vflip, rot=-14.8deg, scale=1.04, shift=(-12.4,-1.8), contrast=0.96, brightness=-12.5",887393
+pale_train_05.jpg,pale_train_05_aug_003.jpg,pale,"rot=-23.4deg, scale=1.10, shift=(-0.4,-9.6), contrast=0.96, brightness=-6.0",895312
+pale_train_05.jpg,pale_train_05_aug_004.jpg,pale,"rot=10.0deg, scale=1.00, shift=(-13.9,-0.3), contrast=0.97, brightness=7.5",903231
+pale_train_05.jpg,pale_train_05_aug_005.jpg,pale,"vflip, rot=-5.0deg, scale=0.92, shift=(17.8,4.5), contrast=0.93, brightness=-7.9",911150
+pale_train_06.jpg,pale_train_06_aug_001.jpg,pale,"rot=-6.6deg, scale=1.04, shift=(0.8,-9.0), contrast=1.00, brightness=-11.1",359864
+pale_train_06.jpg,pale_train_06_aug_002.jpg,pale,"hflip, vflip, rot=19.0deg, scale=1.04, shift=(-10.5,6.5), contrast=1.05, brightness=11.3",367783
+pale_train_06.jpg,pale_train_06_aug_003.jpg,pale,"rot=-8.2deg, scale=1.04, shift=(14.8,-17.3), contrast=0.97, brightness=-8.7",375702
+pale_train_06.jpg,pale_train_06_aug_004.jpg,pale,"hflip, vflip, rot=-21.6deg, scale=1.02, shift=(-17.4,-15.0), contrast=1.04, brightness=-11.7",383621
+pale_train_06.jpg,pale_train_06_aug_005.jpg,pale,"hflip, rot=-23.6deg, scale=0.91, shift=(-17.2,-11.0), contrast=0.97, brightness=12.5",391540
+pale_train_07.jpg,pale_train_07_aug_001.jpg,pale,"rot=18.9deg, scale=1.07, shift=(-5.5,16.5), contrast=0.94, brightness=5.8",770157
+pale_train_07.jpg,pale_train_07_aug_002.jpg,pale,"vflip, rot=5.7deg, scale=1.06, shift=(-13.6,-0.4), contrast=0.99, brightness=13.9",778076
+pale_train_07.jpg,pale_train_07_aug_003.jpg,pale,"hflip, vflip, rot=24.9deg, scale=1.06, shift=(-0.8,3.5), contrast=0.97, brightness=-5.8",785995
+pale_train_07.jpg,pale_train_07_aug_004.jpg,pale,"rot=15.9deg, scale=0.94, shift=(-9.5,-3.6), contrast=1.06, brightness=9.1",793914
+pale_train_07.jpg,pale_train_07_aug_005.jpg,pale,"rot=19.0deg, scale=0.99, shift=(14.6,16.9), contrast=1.06, brightness=5.1",801833
+pale_train_08.jpg,pale_train_08_aug_001.jpg,pale,"rot=-20.2deg, scale=1.02, shift=(14.0,13.2), contrast=1.05, brightness=-11.3",23556
+pale_train_08.jpg,pale_train_08_aug_002.jpg,pale,"rot=-15.5deg, scale=0.92, shift=(12.4,9.2), contrast=0.95, brightness=4.5",31475
+pale_train_08.jpg,pale_train_08_aug_003.jpg,pale,"hflip, rot=-20.2deg, scale=1.04, shift=(0.6,0.2), contrast=1.08, brightness=6.5",39394
+pale_train_08.jpg,pale_train_08_aug_004.jpg,pale,"hflip, rot=7.1deg, scale=1.04, shift=(-17.8,-14.6), contrast=1.05, brightness=-10.1",47313
+pale_train_08.jpg,pale_train_08_aug_005.jpg,pale,"hflip, rot=-21.6deg, scale=0.91, shift=(8.1,13.0), contrast=1.01, brightness=-8.4",55232
+pale_train_09.jpg,pale_train_09_aug_001.jpg,pale,"hflip, rot=-18.9deg, scale=0.94, shift=(-9.2,4.6), contrast=1.05, brightness=11.7",300888
+pale_train_09.jpg,pale_train_09_aug_002.jpg,pale,"hflip, vflip, rot=-17.7deg, scale=1.03, shift=(-16.0,-13.8), contrast=0.93, brightness=1.6",308807
+pale_train_09.jpg,pale_train_09_aug_003.jpg,pale,"hflip, rot=-6.5deg, scale=1.06, shift=(12.8,7.5), contrast=0.94, brightness=4.3",316726
+pale_train_09.jpg,pale_train_09_aug_004.jpg,pale,"vflip, rot=20.3deg, scale=1.06, shift=(15.3,-8.4), contrast=0.98, brightness=-5.1",324645
+pale_train_09.jpg,pale_train_09_aug_005.jpg,pale,"vflip, rot=-8.4deg, scale=1.00, shift=(9.1,-15.1), contrast=1.07, brightness=6.3",332564
+pale_train_10.jpg,pale_train_10_aug_001.jpg,pale,"rot=18.3deg, scale=1.00, shift=(1.7,-16.1), contrast=0.93, brightness=-9.3",797323
+pale_train_10.jpg,pale_train_10_aug_002.jpg,pale,"vflip, rot=14.8deg, scale=0.94, shift=(10.4,-0.5), contrast=0.99, brightness=3.7",805242
+pale_train_10.jpg,pale_train_10_aug_003.jpg,pale,"hflip, rot=2.2deg, scale=0.95, shift=(-4.1,17.1), contrast=1.08, brightness=-4.0",813161
+pale_train_10.jpg,pale_train_10_aug_004.jpg,pale,"hflip, vflip, rot=-14.2deg, scale=0.97, shift=(-3.8,3.5), contrast=0.92, brightness=-2.1",821080
+pale_train_10.jpg,pale_train_10_aug_005.jpg,pale,"hflip, rot=10.9deg, scale=1.08, shift=(-12.1,-14.3), contrast=0.93, brightness=-14.4",828999
+pale_train_11.jpg,pale_train_11_aug_001.jpg,pale,"hflip, vflip, rot=12.7deg, scale=0.95, shift=(0.3,-8.8), contrast=0.99, brightness=-2.8",731602
+pale_train_11.jpg,pale_train_11_aug_002.jpg,pale,"vflip, rot=-10.6deg, scale=1.03, shift=(-0.8,-7.2), contrast=1.05, brightness=12.0",739521
+pale_train_11.jpg,pale_train_11_aug_003.jpg,pale,"hflip, rot=16.4deg, scale=1.01, shift=(4.4,15.9), contrast=0.94, brightness=4.9",747440
+pale_train_11.jpg,pale_train_11_aug_004.jpg,pale,"hflip, rot=9.7deg, scale=1.04, shift=(12.1,11.9), contrast=1.01, brightness=-7.6",755359
+pale_train_11.jpg,pale_train_11_aug_005.jpg,pale,"rot=-18.1deg, scale=0.92, shift=(-9.4,11.5), contrast=0.98, brightness=3.4",763278
+pale_train_12.jpg,pale_train_12_aug_001.jpg,pale,"hflip, vflip, rot=-23.3deg, scale=0.91, shift=(16.3,-16.1), contrast=1.00, brightness=-3.7",218997
+pale_train_12.jpg,pale_train_12_aug_002.jpg,pale,"hflip, rot=-18.1deg, scale=1.06, shift=(12.4,-4.1), contrast=1.04, brightness=14.5",226916
+pale_train_12.jpg,pale_train_12_aug_003.jpg,pale,"rot=18.0deg, scale=0.98, shift=(16.2,6.8), contrast=0.96, brightness=7.2",234835
+pale_train_12.jpg,pale_train_12_aug_004.jpg,pale,"hflip, rot=-9.5deg, scale=1.05, shift=(3.3,10.4), contrast=1.05, brightness=-13.4",242754
+pale_train_12.jpg,pale_train_12_aug_005.jpg,pale,"hflip, rot=-22.1deg, scale=0.95, shift=(8.2,-9.7), contrast=1.06, brightness=1.9",250673
+pale_train_13.jpg,pale_train_13_aug_001.jpg,pale,"hflip, rot=14.4deg, scale=1.02, shift=(8.3,11.6), contrast=1.01, brightness=-14.9",191711
+pale_train_13.jpg,pale_train_13_aug_002.jpg,pale,"vflip, rot=-0.6deg, scale=1.03, shift=(3.9,-2.3), contrast=1.03, brightness=0.9",199630
+pale_train_13.jpg,pale_train_13_aug_003.jpg,pale,"rot=-12.5deg, scale=1.07, shift=(7.0,14.4), contrast=1.00, brightness=-5.5",207549
+pale_train_13.jpg,pale_train_13_aug_004.jpg,pale,"hflip, rot=13.8deg, scale=1.02, shift=(-14.6,-0.3), contrast=1.07, brightness=-3.9",215468
+pale_train_13.jpg,pale_train_13_aug_005.jpg,pale,"vflip, rot=-11.6deg, scale=1.03, shift=(10.6,9.7), contrast=0.96, brightness=-1.1",223387
+pale_train_14.jpg,pale_train_14_aug_001.jpg,pale,"rot=14.3deg, scale=1.08, shift=(17.4,17.4), contrast=1.08, brightness=-9.1",743284
+pale_train_14.jpg,pale_train_14_aug_002.jpg,pale,"rot=17.8deg, scale=1.01, shift=(7.7,17.0), contrast=0.93, brightness=-5.3",751203
+pale_train_14.jpg,pale_train_14_aug_003.jpg,pale,"rot=-1.8deg, scale=1.07, shift=(-14.7,9.3), contrast=1.03, brightness=3.5",759122
+pale_train_14.jpg,pale_train_14_aug_004.jpg,pale,"hflip, vflip, rot=4.1deg, scale=1.09, shift=(-2.9,-7.7), contrast=1.05, brightness=-7.7",767041
+pale_train_14.jpg,pale_train_14_aug_005.jpg,pale,"vflip, rot=-20.5deg, scale=0.97, shift=(5.5,4.0), contrast=1.02, brightness=6.4",774960
+pale_train_15.jpg,pale_train_15_aug_001.jpg,pale,"rot=-8.1deg, scale=0.94, shift=(2.1,7.8), contrast=1.01, brightness=-14.8",304119
+pale_train_15.jpg,pale_train_15_aug_002.jpg,pale,"rot=-21.7deg, scale=0.98, shift=(-8.3,9.1), contrast=1.05, brightness=1.2",312038
+pale_train_15.jpg,pale_train_15_aug_003.jpg,pale,"hflip, rot=6.8deg, scale=0.95, shift=(-11.6,10.1), contrast=1.00, brightness=-8.8",319957
+pale_train_15.jpg,pale_train_15_aug_004.jpg,pale,"rot=-23.9deg, scale=1.07, shift=(-1.6,-9.5), contrast=0.94, brightness=10.5",327876
+pale_train_15.jpg,pale_train_15_aug_005.jpg,pale,"rot=5.1deg, scale=0.90, shift=(5.0,17.4), contrast=1.03, brightness=-6.0",335795
+pale_train_16.jpg,pale_train_16_aug_001.jpg,pale,"rot=12.2deg, scale=0.94, shift=(7.6,15.7), contrast=1.07, brightness=7.5",634340
+pale_train_16.jpg,pale_train_16_aug_002.jpg,pale,"hflip, rot=19.3deg, scale=1.02, shift=(-7.0,13.8), contrast=1.06, brightness=-14.5",642259
+pale_train_16.jpg,pale_train_16_aug_003.jpg,pale,"rot=6.0deg, scale=1.05, shift=(-15.3,-17.1), contrast=0.94, brightness=6.8",650178
+pale_train_16.jpg,pale_train_16_aug_004.jpg,pale,"hflip, rot=0.9deg, scale=0.91, shift=(-5.8,-13.4), contrast=0.92, brightness=2.4",658097
+pale_train_16.jpg,pale_train_16_aug_005.jpg,pale,"rot=0.8deg, scale=1.07, shift=(12.3,-5.0), contrast=1.07, brightness=8.8",666016
+pale_train_17.jpg,pale_train_17_aug_001.jpg,pale,"rot=-24.3deg, scale=1.06, shift=(-1.6,-9.7), contrast=1.06, brightness=7.4",124594
+pale_train_17.jpg,pale_train_17_aug_002.jpg,pale,"hflip, rot=-21.2deg, scale=0.96, shift=(2.5,12.2), contrast=0.96, brightness=14.7",132513
+pale_train_17.jpg,pale_train_17_aug_003.jpg,pale,"rot=-23.0deg, scale=0.95, shift=(-11.8,-4.0), contrast=0.96, brightness=6.7",140432
+pale_train_17.jpg,pale_train_17_aug_004.jpg,pale,"hflip, rot=-23.0deg, scale=1.02, shift=(-3.7,9.2), contrast=1.06, brightness=3.8",148351
+pale_train_17.jpg,pale_train_17_aug_005.jpg,pale,"hflip, vflip, rot=-24.1deg, scale=1.03, shift=(4.0,12.8), contrast=0.96, brightness=13.7",156270
+pale_train_18.jpg,pale_train_18_aug_001.jpg,pale,"hflip, rot=-1.9deg, scale=0.97, shift=(5.0,6.5), contrast=0.95, brightness=-11.4",575820
+pale_train_18.jpg,pale_train_18_aug_002.jpg,pale,"rot=-5.4deg, scale=1.00, shift=(8.2,-2.7), contrast=0.96, brightness=-7.3",583739
+pale_train_18.jpg,pale_train_18_aug_003.jpg,pale,"hflip, rot=-23.0deg, scale=0.91, shift=(4.1,10.7), contrast=0.97, brightness=-13.7",591658
+pale_train_18.jpg,pale_train_18_aug_004.jpg,pale,"rot=-13.5deg, scale=0.91, shift=(-4.6,15.2), contrast=0.95, brightness=-14.9",599577
+pale_train_18.jpg,pale_train_18_aug_005.jpg,pale,"vflip, rot=16.9deg, scale=1.10, shift=(17.6,14.6), contrast=1.02, brightness=12.7",607496
+dried_train_01.jpg,dried_train_01_aug_001.jpg,dried,"vflip, rot=-24.4deg, scale=1.03, shift=(10.9,2.6), contrast=0.94, brightness=14.4",603520
+dried_train_01.jpg,dried_train_01_aug_002.jpg,dried,"rot=-10.1deg, scale=1.07, shift=(16.1,-8.2), contrast=1.06, brightness=2.8",611439
+dried_train_01.jpg,dried_train_01_aug_003.jpg,dried,"hflip, rot=2.2deg, scale=1.02, shift=(0.4,-13.5), contrast=1.07, brightness=-3.4",619358
+dried_train_01.jpg,dried_train_01_aug_004.jpg,dried,"vflip, rot=-4.6deg, scale=0.98, shift=(-10.5,-10.8), contrast=0.92, brightness=-3.7",627277
+dried_train_01.jpg,dried_train_01_aug_005.jpg,dried,"rot=-24.0deg, scale=1.03, shift=(-7.0,-6.4), contrast=1.05, brightness=-7.1",635196
+dried_train_02.jpg,dried_train_02_aug_001.jpg,dried,"hflip, rot=-7.4deg, scale=0.96, shift=(1.0,-2.3), contrast=1.00, brightness=12.2",676480
+dried_train_02.jpg,dried_train_02_aug_002.jpg,dried,"vflip, rot=3.9deg, scale=0.98, shift=(-11.7,-9.8), contrast=0.95, brightness=-4.4",684399
+dried_train_02.jpg,dried_train_02_aug_003.jpg,dried,"rot=22.8deg, scale=1.02, shift=(-3.0,16.3), contrast=0.95, brightness=-14.4",692318
+dried_train_02.jpg,dried_train_02_aug_004.jpg,dried,"hflip, vflip, rot=1.2deg, scale=0.96, shift=(6.8,17.4), contrast=0.99, brightness=-0.3",700237
+dried_train_02.jpg,dried_train_02_aug_005.jpg,dried,"hflip, vflip, rot=4.1deg, scale=1.07, shift=(7.5,5.4), contrast=1.01, brightness=-3.1",708156
+dried_train_03.jpg,dried_train_03_aug_001.jpg,dried,"rot=-6.6deg, scale=0.99, shift=(4.8,6.4), contrast=0.93, brightness=0.9",73212
+dried_train_03.jpg,dried_train_03_aug_002.jpg,dried,"hflip, rot=-13.2deg, scale=1.07, shift=(15.5,7.9), contrast=1.04, brightness=-4.3",81131
+dried_train_03.jpg,dried_train_03_aug_003.jpg,dried,"hflip, vflip, rot=23.3deg, scale=0.94, shift=(7.7,-12.4), contrast=0.93, brightness=-9.2",89050
+dried_train_03.jpg,dried_train_03_aug_004.jpg,dried,"hflip, vflip, rot=16.9deg, scale=1.06, shift=(0.7,9.5), contrast=1.05, brightness=10.7",96969
+dried_train_03.jpg,dried_train_03_aug_005.jpg,dried,"rot=18.4deg, scale=0.95, shift=(-2.8,-0.5), contrast=1.03, brightness=-10.7",104888
+dried_train_04.jpg,dried_train_04_aug_001.jpg,dried,"hflip, rot=10.0deg, scale=1.01, shift=(6.3,0.0), contrast=1.07, brightness=-4.0",774373
+dried_train_04.jpg,dried_train_04_aug_002.jpg,dried,"hflip, vflip, rot=22.3deg, scale=1.09, shift=(0.5,3.5), contrast=1.07, brightness=2.0",782292
+dried_train_04.jpg,dried_train_04_aug_003.jpg,dried,"rot=24.4deg, scale=0.93, shift=(9.6,15.2), contrast=0.97, brightness=-1.4",790211
+dried_train_04.jpg,dried_train_04_aug_004.jpg,dried,"hflip, vflip, rot=-11.6deg, scale=1.09, shift=(11.6,4.2), contrast=1.05, brightness=-6.3",798130
+dried_train_04.jpg,dried_train_04_aug_005.jpg,dried,"vflip, rot=-17.7deg, scale=0.97, shift=(-2.8,13.9), contrast=0.93, brightness=0.6",806049
+dried_train_05.jpg,dried_train_05_aug_001.jpg,dried,"rot=0.5deg, scale=1.07, shift=(16.3,-17.7), contrast=0.99, brightness=-14.7",155486
+dried_train_05.jpg,dried_train_05_aug_002.jpg,dried,"rot=-0.8deg, scale=1.03, shift=(11.2,-8.2), contrast=1.07, brightness=12.3",163405
+dried_train_05.jpg,dried_train_05_aug_003.jpg,dried,"hflip, vflip, rot=14.6deg, scale=0.95, shift=(-7.1,3.8), contrast=1.01, brightness=-14.6",171324
+dried_train_05.jpg,dried_train_05_aug_004.jpg,dried,"rot=15.5deg, scale=0.93, shift=(3.8,16.4), contrast=1.03, brightness=-3.1",179243
+dried_train_05.jpg,dried_train_05_aug_005.jpg,dried,"rot=3.6deg, scale=1.08, shift=(-11.5,-16.6), contrast=1.02, brightness=-4.7",187162
+dried_train_06.jpg,dried_train_06_aug_001.jpg,dried,"hflip, vflip, rot=24.8deg, scale=1.06, shift=(-8.6,6.4), contrast=0.97, brightness=8.8",158824
+dried_train_06.jpg,dried_train_06_aug_002.jpg,dried,"rot=20.6deg, scale=1.03, shift=(11.9,-1.3), contrast=0.95, brightness=4.9",166743
+dried_train_06.jpg,dried_train_06_aug_003.jpg,dried,"rot=13.5deg, scale=1.09, shift=(-8.3,-2.0), contrast=1.07, brightness=10.8",174662
+dried_train_06.jpg,dried_train_06_aug_004.jpg,dried,"hflip, rot=-9.5deg, scale=1.09, shift=(-8.5,-5.9), contrast=1.01, brightness=-7.9",182581
+dried_train_06.jpg,dried_train_06_aug_005.jpg,dried,"hflip, rot=13.0deg, scale=1.00, shift=(17.0,14.7), contrast=0.99, brightness=-11.6",190500
+dried_train_07.jpg,dried_train_07_aug_001.jpg,dried,"rot=10.0deg, scale=0.92, shift=(2.9,-8.2), contrast=1.04, brightness=5.2",568007
+dried_train_07.jpg,dried_train_07_aug_002.jpg,dried,"hflip, rot=0.6deg, scale=0.94, shift=(8.9,2.5), contrast=0.97, brightness=1.5",575926
+dried_train_07.jpg,dried_train_07_aug_003.jpg,dried,"hflip, rot=-11.6deg, scale=0.95, shift=(8.1,10.1), contrast=1.01, brightness=-8.2",583845
+dried_train_07.jpg,dried_train_07_aug_004.jpg,dried,"rot=13.9deg, scale=1.03, shift=(-7.1,12.1), contrast=1.06, brightness=-1.9",591764
+dried_train_07.jpg,dried_train_07_aug_005.jpg,dried,"hflip, rot=-17.2deg, scale=0.97, shift=(12.9,5.7), contrast=1.08, brightness=14.4",599683
+dried_train_08.jpg,dried_train_08_aug_001.jpg,dried,"vflip, rot=-15.2deg, scale=1.01, shift=(-3.6,-13.8), contrast=0.97, brightness=8.7",187237
+dried_train_08.jpg,dried_train_08_aug_002.jpg,dried,"hflip, rot=-3.1deg, scale=1.02, shift=(7.8,3.2), contrast=1.06, brightness=-9.9",195156
+dried_train_08.jpg,dried_train_08_aug_003.jpg,dried,"rot=9.7deg, scale=0.95, shift=(10.3,16.4), contrast=1.07, brightness=-9.2",203075
+dried_train_08.jpg,dried_train_08_aug_004.jpg,dried,"hflip, vflip, rot=14.1deg, scale=1.00, shift=(-0.5,1.4), contrast=0.98, brightness=-5.3",210994
+dried_train_08.jpg,dried_train_08_aug_005.jpg,dried,"hflip, rot=21.6deg, scale=1.08, shift=(-2.2,0.6), contrast=1.07, brightness=-7.5",218913
+dried_train_09.jpg,dried_train_09_aug_001.jpg,dried,"vflip, rot=-9.7deg, scale=1.07, shift=(-4.3,-10.3), contrast=0.98, brightness=4.8",648013
+dried_train_09.jpg,dried_train_09_aug_002.jpg,dried,"hflip, vflip, rot=20.3deg, scale=1.05, shift=(14.9,9.3), contrast=0.98, brightness=13.7",655932
+dried_train_09.jpg,dried_train_09_aug_003.jpg,dried,"vflip, rot=-15.0deg, scale=0.99, shift=(1.6,16.8), contrast=0.97, brightness=-12.7",663851
+dried_train_09.jpg,dried_train_09_aug_004.jpg,dried,"hflip, rot=1.5deg, scale=1.00, shift=(9.9,1.6), contrast=1.01, brightness=-14.1",671770
+dried_train_09.jpg,dried_train_09_aug_005.jpg,dried,"hflip, vflip, rot=-6.4deg, scale=0.96, shift=(1.2,9.4), contrast=0.98, brightness=8.0",679689
+dried_train_10.jpg,dried_train_10_aug_001.jpg,dried,"rot=20.8deg, scale=0.91, shift=(4.7,4.5), contrast=1.07, brightness=11.9",581824
+dried_train_10.jpg,dried_train_10_aug_002.jpg,dried,"hflip, vflip, rot=13.7deg, scale=1.08, shift=(7.9,-0.8), contrast=0.93, brightness=-3.2",589743
+dried_train_10.jpg,dried_train_10_aug_003.jpg,dried,"hflip, vflip, rot=-13.1deg, scale=0.96, shift=(-17.2,17.5), contrast=0.94, brightness=-8.6",597662
+dried_train_10.jpg,dried_train_10_aug_004.jpg,dried,"rot=3.5deg, scale=1.05, shift=(14.9,-8.5), contrast=1.01, brightness=14.1",605581
+dried_train_10.jpg,dried_train_10_aug_005.jpg,dried,"rot=0.1deg, scale=1.09, shift=(-16.7,14.4), contrast=0.93, brightness=-8.9",613500
+dried_train_11.jpg,dried_train_11_aug_001.jpg,dried,"hflip, rot=-16.8deg, scale=0.90, shift=(4.7,-5.5), contrast=0.93, brightness=5.8",563547
+dried_train_11.jpg,dried_train_11_aug_002.jpg,dried,"hflip, rot=22.5deg, scale=1.01, shift=(15.2,16.8), contrast=1.05, brightness=3.6",571466
+dried_train_11.jpg,dried_train_11_aug_003.jpg,dried,"hflip, rot=-6.6deg, scale=0.92, shift=(15.9,0.2), contrast=0.92, brightness=-3.2",579385
+dried_train_11.jpg,dried_train_11_aug_004.jpg,dried,"hflip, vflip, rot=17.1deg, scale=1.04, shift=(4.7,5.3), contrast=1.04, brightness=10.6",587304
+dried_train_11.jpg,dried_train_11_aug_005.jpg,dried,"rot=-22.3deg, scale=1.10, shift=(5.7,-15.8), contrast=1.05, brightness=-6.6",595223
+dried_train_12.jpg,dried_train_12_aug_001.jpg,dried,"hflip, rot=3.9deg, scale=0.95, shift=(4.5,-17.0), contrast=1.05, brightness=-10.4",925562
+dried_train_12.jpg,dried_train_12_aug_002.jpg,dried,"hflip, rot=-20.4deg, scale=0.94, shift=(15.1,-1.9), contrast=1.03, brightness=-8.2",933481
+dried_train_12.jpg,dried_train_12_aug_003.jpg,dried,"hflip, rot=-1.2deg, scale=0.90, shift=(14.5,-10.3), contrast=1.05, brightness=-11.5",941400
+dried_train_12.jpg,dried_train_12_aug_004.jpg,dried,"hflip, vflip, rot=18.6deg, scale=1.09, shift=(0.9,13.0), contrast=1.02, brightness=-8.2",949319
+dried_train_12.jpg,dried_train_12_aug_005.jpg,dried,"hflip, rot=-8.0deg, scale=0.93, shift=(-0.4,-1.6), contrast=1.03, brightness=-5.7",957238
+dried_train_13.jpg,dried_train_13_aug_001.jpg,dried,"hflip, vflip, rot=-24.5deg, scale=0.96, shift=(0.5,-12.5), contrast=0.96, brightness=-8.8",857269
+dried_train_13.jpg,dried_train_13_aug_002.jpg,dried,"hflip, vflip, rot=-23.9deg, scale=1.00, shift=(-0.3,8.8), contrast=0.99, brightness=-7.9",865188
+dried_train_13.jpg,dried_train_13_aug_003.jpg,dried,"vflip, rot=22.9deg, scale=1.07, shift=(-7.2,-4.8), contrast=0.98, brightness=-6.8",873107
+dried_train_13.jpg,dried_train_13_aug_004.jpg,dried,"rot=4.4deg, scale=0.91, shift=(-1.4,-12.4), contrast=1.06, brightness=13.3",881026
+dried_train_13.jpg,dried_train_13_aug_005.jpg,dried,"vflip, rot=-16.1deg, scale=1.04, shift=(1.8,14.9), contrast=0.93, brightness=-6.1",888945
+dried_train_14.jpg,dried_train_14_aug_001.jpg,dried,"hflip, vflip, rot=-15.4deg, scale=0.95, shift=(-10.6,-5.8), contrast=1.07, brightness=14.8",351685
+dried_train_14.jpg,dried_train_14_aug_002.jpg,dried,"hflip, vflip, rot=17.0deg, scale=1.09, shift=(6.4,17.2), contrast=1.08, brightness=-9.4",359604
+dried_train_14.jpg,dried_train_14_aug_003.jpg,dried,"rot=2.6deg, scale=0.96, shift=(-3.8,12.7), contrast=1.07, brightness=0.3",367523
+dried_train_14.jpg,dried_train_14_aug_004.jpg,dried,"hflip, rot=-19.5deg, scale=0.99, shift=(1.3,8.3), contrast=0.96, brightness=5.2",375442
+dried_train_14.jpg,dried_train_14_aug_005.jpg,dried,"rot=10.4deg, scale=1.04, shift=(8.8,4.2), contrast=1.05, brightness=-11.1",383361
+dried_train_15.jpg,dried_train_15_aug_001.jpg,dried,"hflip, rot=22.9deg, scale=0.95, shift=(-10.9,-14.4), contrast=0.93, brightness=5.1",733983
+dried_train_15.jpg,dried_train_15_aug_002.jpg,dried,"hflip, rot=-4.6deg, scale=0.99, shift=(7.5,-4.4), contrast=1.03, brightness=8.8",741902
+dried_train_15.jpg,dried_train_15_aug_003.jpg,dried,"rot=-8.5deg, scale=1.02, shift=(-12.9,-13.2), contrast=1.07, brightness=-1.0",749821
+dried_train_15.jpg,dried_train_15_aug_004.jpg,dried,"rot=8.2deg, scale=1.03, shift=(-2.1,-16.9), contrast=1.03, brightness=8.3",757740
+dried_train_15.jpg,dried_train_15_aug_005.jpg,dried,"vflip, rot=9.0deg, scale=0.92, shift=(-14.4,1.8), contrast=0.93, brightness=9.9",765659
+dried_train_16.jpg,dried_train_16_aug_001.jpg,dried,"rot=-9.9deg, scale=1.08, shift=(-7.5,-12.4), contrast=1.05, brightness=8.5",634519
+dried_train_16.jpg,dried_train_16_aug_002.jpg,dried,"hflip, rot=0.3deg, scale=1.01, shift=(-14.6,-0.6), contrast=1.01, brightness=14.0",642438
+dried_train_16.jpg,dried_train_16_aug_003.jpg,dried,"hflip, rot=2.4deg, scale=0.94, shift=(-5.0,13.5), contrast=0.95, brightness=5.3",650357
+dried_train_16.jpg,dried_train_16_aug_004.jpg,dried,"vflip, rot=22.2deg, scale=1.00, shift=(-5.8,-11.9), contrast=1.08, brightness=-1.9",658276
+dried_train_16.jpg,dried_train_16_aug_005.jpg,dried,"rot=-22.0deg, scale=1.06, shift=(-1.9,-8.0), contrast=0.95, brightness=4.8",666195
+dried_train_17.jpg,dried_train_17_aug_001.jpg,dried,"hflip, vflip, rot=16.2deg, scale=1.08, shift=(1.0,-14.3), contrast=1.04, brightness=14.0",931972
+dried_train_17.jpg,dried_train_17_aug_002.jpg,dried,"rot=-16.8deg, scale=0.93, shift=(-7.2,4.2), contrast=0.98, brightness=-14.6",939891
+dried_train_17.jpg,dried_train_17_aug_003.jpg,dried,"hflip, rot=-17.3deg, scale=0.96, shift=(2.0,9.9), contrast=1.00, brightness=-9.5",947810
+dried_train_17.jpg,dried_train_17_aug_004.jpg,dried,"hflip, rot=-9.7deg, scale=0.95, shift=(-5.5,-11.9), contrast=0.96, brightness=-14.4",955729
+dried_train_17.jpg,dried_train_17_aug_005.jpg,dried,"hflip, rot=-23.5deg, scale=1.09, shift=(14.1,-9.6), contrast=0.95, brightness=-0.8",963648
+dried_train_18.jpg,dried_train_18_aug_001.jpg,dried,"rot=-20.3deg, scale=1.08, shift=(16.2,-15.4), contrast=1.01, brightness=-8.5",505428
+dried_train_18.jpg,dried_train_18_aug_002.jpg,dried,"rot=7.6deg, scale=0.93, shift=(13.5,2.2), contrast=1.06, brightness=-2.5",513347
+dried_train_18.jpg,dried_train_18_aug_003.jpg,dried,"rot=-14.2deg, scale=1.06, shift=(-6.5,4.8), contrast=0.96, brightness=3.1",521266
+dried_train_18.jpg,dried_train_18_aug_004.jpg,dried,"hflip, vflip, rot=22.0deg, scale=1.03, shift=(-12.2,-4.2), contrast=1.01, brightness=0.3",529185
+dried_train_18.jpg,dried_train_18_aug_005.jpg,dried,"hflip, rot=-22.6deg, scale=1.10, shift=(10.7,-11.7), contrast=1.04, brightness=3.9",537104

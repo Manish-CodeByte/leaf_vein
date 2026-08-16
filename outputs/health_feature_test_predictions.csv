@@ -1,0 +1,16 @@
+image_path,true_class,Model_A_prediction,Model_A_confidence,Model_B_prediction,Model_B_confidence,Model_C_prediction,Model_C_confidence
+dataset\test\healthy\healthy_test_01.jpg,healthy,healthy,1.0,healthy,1.0,healthy,1.0
+dataset\test\healthy\healthy_test_02.jpg,healthy,healthy,1.0,healthy,1.0,healthy,1.0
+dataset\test\healthy\healthy_test_03.jpg,healthy,healthy,1.0,healthy,1.0,healthy,0.99
+dataset\test\healthy\healthy_test_04.jpg,healthy,healthy,1.0,healthy,1.0,healthy,1.0
+dataset\test\healthy\healthy_test_05.jpg,healthy,healthy,1.0,healthy,1.0,healthy,1.0
+dataset\test\pale\pale_test_01.jpg,pale,pale,0.99,pale,0.98,pale,0.99
+dataset\test\pale\pale_test_02.jpg,pale,pale,1.0,pale,1.0,pale,1.0
+dataset\test\pale\pale_test_03.jpg,pale,pale,0.99,pale,0.99,pale,1.0
+dataset\test\pale\pale_test_04.jpg,pale,pale,0.99,pale,0.99,pale,0.99
+dataset\test\pale\pale_test_05.jpg,pale,pale,1.0,pale,1.0,pale,1.0
+dataset\test\dried\dried_test_01.jpg,dried,dried,1.0,dried,1.0,dried,1.0
+dataset\test\dried\dried_test_02.jpg,dried,dried,0.93,dried,0.92,dried,0.88
+dataset\test\dried\dried_test_03.jpg,dried,dried,1.0,dried,1.0,dried,1.0
+dataset\test\dried\dried_test_04.jpg,dried,dried,1.0,dried,1.0,dried,1.0
+dataset\test\dried\dried_test_05.jpg,dried,dried,1.0,dried,0.99,dried,1.0

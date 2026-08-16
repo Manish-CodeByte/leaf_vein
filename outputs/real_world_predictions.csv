@@ -1,0 +1,16 @@
+image_path,identifier_prediction,identifier_confidence,health_prediction,healthy_probability,pale_probability,dried_probability,health_confidence
+dataset/real_world_test/real_dried_01.jpg,Non-Hibiscus,0.16,N/A (Rejected at Stage 1),0.0,0.0,0.0,0.0
+dataset/real_world_test/real_dried_02.jpg,Hibiscus,0.6,dried,5.705392686650157e-05,0.00013146370474714786,0.9998114705085754,0.9998114705085754
+dataset/real_world_test/real_dried_03.jpg,Non-Hibiscus,0.2,N/A (Rejected at Stage 1),0.0,0.0,0.0,0.0
+dataset/real_world_test/real_dried_04.jpg,Hibiscus,0.56,dried,0.0001129664815380238,0.00036707334220409393,0.999519944190979,0.999519944190979
+dataset/real_world_test/real_healthy_01.jpg,Hibiscus,0.64,healthy,0.9417550563812256,0.05782865360379219,0.0004163377161603421,0.9417550563812256
+dataset/real_world_test/real_healthy_02.jpg,Hibiscus,0.62,healthy,0.9996125102043152,0.0003806352324318141,6.937374564586207e-06,0.9996125102043152
+dataset/real_world_test/real_healthy_03.jpg,Hibiscus,0.98,healthy,0.9556577801704407,0.043676283210515976,0.0006660520448349416,0.9556577801704407
+dataset/real_world_test/real_healthy_04.jpg,Hibiscus,0.54,healthy,0.9981198906898499,0.0018708965508267283,9.174555998470169e-06,0.9981198906898499
+dataset/real_world_test/real_non_hibiscus_01.jpg,Hibiscus,0.5111111111111112,dried,0.07705315202474594,0.23746493458747864,0.6854819655418396,0.6854819655418396
+dataset/real_world_test/real_non_hibiscus_02.jpg,Non-Hibiscus,0.07111111111111111,N/A (Rejected at Stage 1),0.0,0.0,0.0,0.0
+dataset/real_world_test/real_non_hibiscus_03.jpg,Hibiscus,0.5311111111111111,dried,0.09723292291164398,0.38788697123527527,0.5148801207542419,0.5148801207542419
+dataset/real_world_test/real_pale_01.jpg,Hibiscus,0.8,pale,2.2340424038702622e-05,0.9999765157699585,1.095659513339342e-06,0.9999765157699585
+dataset/real_world_test/real_pale_02.jpg,Hibiscus,0.58,pale,6.215439043444348e-07,0.9999992847442627,8.700683196138925e-08,0.9999992847442627
+dataset/real_world_test/real_pale_03.jpg,Hibiscus,0.46,pale,2.4656776531628566e-06,0.9999972581863403,2.5700006744955317e-07,0.9999972581863403
+dataset/real_world_test/real_pale_04.jpg,Hibiscus,0.66,pale,3.332761025376385e-06,0.9999963045120239,3.397503860469442e-07,0.9999963045120239

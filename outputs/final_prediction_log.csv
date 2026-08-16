@@ -1,0 +1,5 @@
+timestamp,image_path,stage1_prediction,stage1_confidence,stage1_decision,stage2_prediction,stage2_confidence,final_result
+2026-08-16 23:16:20,dataset/test/healthy/healthy_test_01.jpg,Hibiscus,1.0,ACCEPTED,healthy,1.0,Rosa-sinensis Leaf — Visual Condition: HEALTHY
+2026-08-16 23:16:30,dataset/test/pale/pale_test_01.jpg,Hibiscus,0.98,ACCEPTED,pale,0.99,Rosa-sinensis Leaf — Visual Condition: PALE
+2026-08-16 23:16:38,dataset/test/dried/dried_test_01.jpg,Hibiscus,1.0,ACCEPTED,dried,1.0,Rosa-sinensis Leaf — Visual Condition: DRIED
+2026-08-16 23:16:45,dataset/Non-hibiscus/other_leaf_maple.png,Non-Hibiscus,0.0611,REJECTED,BYPASSED,BYPASSED,Not a Rosa-sinensis leaf (Pipeline Terminated)

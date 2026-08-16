@@ -1,0 +1,10 @@
+model,feature_configuration,feature_count,accuracy,precision_macro,recall_macro,f1_macro
+RandomForest,Model_A (Shape+Colour+Texture),36,1.0,1.0,1.0,1.0
+SVM_RBF,Model_A (Shape+Colour+Texture),36,1.0,1.0,1.0,1.0
+LogisticRegression,Model_A (Shape+Colour+Texture),36,1.0,1.0,1.0,1.0
+RandomForest,Model_B (Shape+Colour+Texture+Vein),43,1.0,1.0,1.0,1.0
+SVM_RBF,Model_B (Shape+Colour+Texture+Vein),43,1.0,1.0,1.0,1.0
+LogisticRegression,Model_B (Shape+Colour+Texture+Vein),43,1.0,1.0,1.0,1.0
+RandomForest,Model_C (Full 47 Features),47,1.0,1.0,1.0,1.0
+SVM_RBF,Model_C (Full 47 Features),47,1.0,1.0,1.0,1.0
+LogisticRegression,Model_C (Full 47 Features),47,1.0,1.0,1.0,1.0

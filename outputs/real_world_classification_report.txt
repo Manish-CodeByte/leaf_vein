@@ -1,0 +1,18 @@
+REAL-WORLD GENERALIZATION TEST EVALUATION REPORT
+==================================================
+Total Tested: 15
+Correct Predictions: 11/15
+Incorrect Predictions: 4/15
+Overall Pipeline Accuracy: 73.33%
+
+CLASSIFICATION REPORT:
+              precision    recall  f1-score   support
+
+non_hibiscus     0.3333    0.3333    0.3333         3
+     healthy     1.0000    1.0000    1.0000         4
+        pale     1.0000    1.0000    1.0000         4
+       dried     0.5000    0.5000    0.5000         4
+
+    accuracy                         0.7333        15
+   macro avg     0.7083    0.7083    0.7083        15
+weighted avg     0.7333    0.7333    0.7333        15

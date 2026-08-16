@@ -1,0 +1,16 @@
+image_path,true_class,original_mobilenet_prediction,original_mobilenet_confidence,augmented_mobilenet_prediction,augmented_mobilenet_confidence,feature_model_prediction,feature_model_confidence
+dataset\test\healthy\healthy_test_01.jpg,healthy,healthy,1.0,healthy,1.0,healthy,1.0
+dataset\test\healthy\healthy_test_02.jpg,healthy,healthy,0.9999,healthy,1.0,healthy,1.0
+dataset\test\healthy\healthy_test_03.jpg,healthy,healthy,0.9999,healthy,1.0,healthy,1.0
+dataset\test\healthy\healthy_test_04.jpg,healthy,healthy,1.0,healthy,1.0,healthy,1.0
+dataset\test\healthy\healthy_test_05.jpg,healthy,healthy,1.0,healthy,1.0,healthy,1.0
+dataset\test\pale\pale_test_01.jpg,pale,pale,1.0,pale,1.0,pale,0.99
+dataset\test\pale\pale_test_02.jpg,pale,pale,1.0,pale,1.0,pale,1.0
+dataset\test\pale\pale_test_03.jpg,pale,pale,1.0,pale,1.0,pale,0.99
+dataset\test\pale\pale_test_04.jpg,pale,pale,1.0,pale,1.0,pale,0.99
+dataset\test\pale\pale_test_05.jpg,pale,pale,1.0,pale,1.0,pale,1.0
+dataset\test\dried\dried_test_01.jpg,dried,dried,0.9999,dried,1.0,dried,1.0
+dataset\test\dried\dried_test_02.jpg,dried,dried,0.9998,dried,1.0,dried,0.93
+dataset\test\dried\dried_test_03.jpg,dried,dried,1.0,dried,1.0,dried,0.96
+dataset\test\dried\dried_test_04.jpg,dried,dried,1.0,dried,1.0,dried,1.0
+dataset\test\dried\dried_test_05.jpg,dried,dried,0.9999,dried,1.0,dried,1.0
