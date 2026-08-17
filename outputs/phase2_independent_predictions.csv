@@ -1,0 +1,16 @@
+image_path,true_label,predicted_label,confidence,correct
+dataset\health_binary\test\healthy\healthy_test_01.jpg,healthy,healthy,0.9734,True
+dataset\health_binary\test\healthy\healthy_test_02.jpg,healthy,healthy,0.9734,True
+dataset\health_binary\test\healthy\healthy_test_03.jpg,healthy,healthy,0.9745,True
+dataset\health_binary\test\healthy\healthy_test_04.jpg,healthy,healthy,0.984,True
+dataset\health_binary\test\healthy\healthy_test_05.jpg,healthy,healthy,0.9784,True
+dataset\health_binary\test\unhealthy\dried_test_01.jpg,unhealthy,unhealthy,0.9904,True
+dataset\health_binary\test\unhealthy\dried_test_02.jpg,unhealthy,unhealthy,0.9994,True
+dataset\health_binary\test\unhealthy\dried_test_03.jpg,unhealthy,unhealthy,0.9996,True
+dataset\health_binary\test\unhealthy\dried_test_04.jpg,unhealthy,unhealthy,0.983,True
+dataset\health_binary\test\unhealthy\dried_test_05.jpg,unhealthy,unhealthy,0.9897,True
+dataset\health_binary\test\unhealthy\pale_test_01.jpg,unhealthy,unhealthy,0.9903,True
+dataset\health_binary\test\unhealthy\pale_test_02.jpg,unhealthy,unhealthy,0.9916,True
+dataset\health_binary\test\unhealthy\pale_test_03.jpg,unhealthy,unhealthy,0.9987,True
+dataset\health_binary\test\unhealthy\pale_test_04.jpg,unhealthy,unhealthy,0.9913,True
+dataset\health_binary\test\unhealthy\pale_test_05.jpg,unhealthy,unhealthy,0.9946,True

@@ -1,0 +1,33 @@
+==================================================
+PHASE 2 — FINAL TEST EVALUATION REPORT
+==================================================
+
+TEST ACCURACY        : 100.00% (15/15)
+MACRO PRECISION      : 1.0000
+MACRO RECALL         : 1.0000
+MACRO F1-SCORE       : 1.0000
+HEALTHY RECALL       : 100.00%
+UNHEALTHY RECALL     : 100.00%
+
+PER-CLASS METRICS:
+  Healthy   : Precision = 1.0000, Recall = 1.0000, F1 = 1.0000
+  Unhealthy : Precision = 1.0000, Recall = 1.0000, F1 = 1.0000
+
+CLASSIFICATION REPORT:
+              precision    recall  f1-score   support
+
+     healthy     1.0000    1.0000    1.0000         5
+   unhealthy     1.0000    1.0000    1.0000        10
+
+    accuracy                         1.0000        15
+   macro avg     1.0000    1.0000    1.0000        15
+weighted avg     1.0000    1.0000    1.0000        15
+
+CONFUSION MATRIX:
+[[ 5  0]
+ [ 0 10]]
+
+MISCLASSIFIED IMAGES:
+  Zero misclassified images on the Phase 2 test set.
+
+==================================================

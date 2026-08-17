@@ -1,0 +1,669 @@
+path,file_type,purpose,training_related,inference_related,dataset_related,model_related,evaluation_related
+.gitignore,no_ext,Infrastructure/Doc,False,False,False,False,False
+download_clutter.py,.py,Infrastructure/Doc,False,False,False,False,False
+download_datasets.py,.py,Dataset,False,False,True,False,False
+expand_negative_dataset.py,.py,Dataset,False,False,True,False,False
+populate_health_dataset.py,.py,Dataset,False,False,True,False,False
+populate_real_world_test.py,.py,Evaluation/Audit,False,False,False,False,True
+predict_final.py,.py,Inference,False,True,False,False,False
+predict_unified_pipeline.py,.py,Inference,False,True,False,False,False
+recommendation_engine.py,.py,Infrastructure/Doc,False,False,False,False,False
+run_real_world_inference.py,.py,Inference,False,True,False,False,False
+test_health_features.py,.py,Evaluation/Audit,False,False,False,False,True
+two_stage_pipeline.py,.py,Infrastructure/Doc,False,False,False,False,False
+data\audit_nutrient_development_dataset.py,.py,Dataset; Evaluation/Audit,False,False,True,False,True
+data\augment_health_dataset.py,.py,Dataset; Training/Augmentation,True,False,True,False,False
+data\augment_nutrient_dataset.py,.py,Dataset; Training/Augmentation,True,False,True,False,False
+data\build_health_feature_dataset.py,.py,Dataset,False,False,True,False,False
+data\build_nutrient_feature_dataset.py,.py,Dataset,False,False,True,False,False
+data\build_phase2_feature_dataset.py,.py,Dataset,False,False,True,False,False
+data\create_health_binary_dataset.py,.py,Dataset,False,False,True,False,False
+data\prepare_nutrient_dataset.py,.py,Dataset,False,False,True,False,False
+data\split_nutrient_dataset.py,.py,Dataset,False,False,True,False,False
+data\test_nutrient_features.py,.py,Evaluation/Audit,False,False,False,False,True
+data\validate_dataset.py,.py,Dataset; Evaluation/Audit,False,False,True,False,True
+data\validate_nutrient_dataset.py,.py,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\real_world_ground_truth.csv,.csv,Dataset,False,False,True,False,False
+dataset\augmented_train\dried\dried_train_01_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_01_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_01_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_01_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_01_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_02_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_02_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_02_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_02_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_02_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_03_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_03_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_03_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_03_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_03_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_04_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_04_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_04_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_04_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_04_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_05_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_05_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_05_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_05_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_05_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_06_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_06_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_06_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_06_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_06_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_07_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_07_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_07_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_07_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_07_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_08_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_08_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_08_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_08_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_08_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_09_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_09_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_09_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_09_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_09_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_10_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_10_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_10_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_10_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_10_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_11_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_11_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_11_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_11_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_11_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_12_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_12_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_12_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_12_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_12_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_13_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_13_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_13_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_13_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_13_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_14_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_14_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_14_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_14_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_14_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_15_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_15_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_15_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_15_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_15_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_16_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_16_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_16_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_16_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_16_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_17_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_17_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_17_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_17_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_17_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_18_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_18_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_18_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_18_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\dried\dried_train_18_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_01_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_01_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_01_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_01_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_01_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_02_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_02_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_02_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_02_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_02_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_03_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_03_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_03_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_03_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_03_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_04_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_04_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_04_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_04_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_04_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_05_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_05_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_05_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_05_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_05_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_06_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_06_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_06_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_06_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_06_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_07_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_07_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_07_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_07_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_07_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_08_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_08_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_08_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_08_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_08_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_09_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_09_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_09_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_09_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_09_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_10_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_10_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_10_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_10_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_10_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_11_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_11_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_11_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_11_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_11_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_12_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_12_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_12_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_12_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_12_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_13_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_13_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_13_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_13_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_13_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_14_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_14_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_14_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_14_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_14_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_15_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_15_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_15_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_15_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_15_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_16_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_16_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_16_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_16_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_16_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_17_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_17_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_17_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_17_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_17_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_18_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_18_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_18_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_18_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\healthy\healthy_train_18_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_01_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_01_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_01_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_01_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_01_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_02_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_02_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_02_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_02_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_02_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_03_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_03_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_03_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_03_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_03_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_04_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_04_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_04_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_04_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_04_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_05_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_05_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_05_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_05_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_05_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_06_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_06_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_06_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_06_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_06_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_07_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_07_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_07_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_07_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_07_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_08_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_08_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_08_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_08_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_08_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_09_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_09_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_09_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_09_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_09_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_10_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_10_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_10_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_10_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_10_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_11_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_11_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_11_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_11_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_11_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_12_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_12_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_12_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_12_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_12_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_13_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_13_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_13_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_13_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_13_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_14_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_14_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_14_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_14_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_14_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_15_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_15_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_15_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_15_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_15_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_16_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_16_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_16_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_16_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_16_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_17_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_17_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_17_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_17_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_17_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_18_aug_001.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_18_aug_002.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_18_aug_003.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_18_aug_004.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\augmented_train\pale\pale_train_18_aug_005.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\healthy\hibiscus_gen_1.png,.png,Dataset,False,False,True,False,False
+dataset\healthy\leaf1.jpeg,.jpeg,Dataset,False,False,True,False,False
+dataset\healthy\leaf2.jpeg,.jpeg,Dataset,False,False,True,False,False
+dataset\healthy\leaf3.jpeg,.jpeg,Dataset,False,False,True,False,False
+dataset\healthy\leaf4.jpeg,.jpeg,Dataset,False,False,True,False,False
+dataset\healthy\leaf5.jpeg,.jpeg,Dataset,False,False,True,False,False
+dataset\health_binary\test\healthy\healthy_test_01.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\test\healthy\healthy_test_02.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\test\healthy\healthy_test_03.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\test\healthy\healthy_test_04.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\test\healthy\healthy_test_05.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\test\unhealthy\dried_test_01.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\test\unhealthy\dried_test_02.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\test\unhealthy\dried_test_03.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\test\unhealthy\dried_test_04.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\test\unhealthy\dried_test_05.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\test\unhealthy\pale_test_01.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\test\unhealthy\pale_test_02.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\test\unhealthy\pale_test_03.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\test\unhealthy\pale_test_04.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\test\unhealthy\pale_test_05.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\train\healthy\healthy_train_01.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\healthy\healthy_train_02.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\healthy\healthy_train_03.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\healthy\healthy_train_04.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\healthy\healthy_train_05.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\healthy\healthy_train_06.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\healthy\healthy_train_07.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\healthy\healthy_train_08.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\healthy\healthy_train_09.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\healthy\healthy_train_10.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\healthy\healthy_train_11.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\healthy\healthy_train_12.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\healthy\healthy_train_13.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\healthy\healthy_train_14.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\healthy\healthy_train_15.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\healthy\healthy_train_16.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\healthy\healthy_train_17.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\healthy\healthy_train_18.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\dried_train_01.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\dried_train_02.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\dried_train_03.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\dried_train_04.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\dried_train_05.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\dried_train_06.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\dried_train_07.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\dried_train_08.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\dried_train_09.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\dried_train_10.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\dried_train_11.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\dried_train_12.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\dried_train_13.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\dried_train_14.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\dried_train_15.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\dried_train_16.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\dried_train_17.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\dried_train_18.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\pale_train_01.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\pale_train_02.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\pale_train_03.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\pale_train_04.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\pale_train_05.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\pale_train_06.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\pale_train_07.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\pale_train_08.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\pale_train_09.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\pale_train_10.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\pale_train_11.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\pale_train_12.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\pale_train_13.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\pale_train_14.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\pale_train_15.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\pale_train_16.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\pale_train_17.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\train\unhealthy\pale_train_18.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\health_binary\val\healthy\healthy_val_01.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\val\healthy\healthy_val_02.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\val\healthy\healthy_val_03.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\val\healthy\healthy_val_04.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\val\unhealthy\dried_val_01.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\val\unhealthy\dried_val_02.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\val\unhealthy\dried_val_03.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\val\unhealthy\dried_val_04.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\val\unhealthy\pale_val_01.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\val\unhealthy\pale_val_02.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\val\unhealthy\pale_val_03.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\health_binary\val\unhealthy\pale_val_04.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\Non-hibiscus\non_hibiscus_clutter_0.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_clutter_1.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_clutter_2.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_clutter_3.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_clutter_4.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_clutter_5.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_clutter_6.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_clutter_7.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_clutter_8.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_clutter_9.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_fern_04.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_fern_09.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_fern_14.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_fern_19.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_fern_24.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_lanceolate_02.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_lanceolate_07.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_lanceolate_12.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_lanceolate_17.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_lanceolate_22.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_maple_05.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_maple_10.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_maple_15.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_maple_20.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_maple_25.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_oak_01.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_oak_06.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_oak_11.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_oak_16.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_oak_21.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_rounded_ivy_03.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_rounded_ivy_08.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_rounded_ivy_13.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_rounded_ivy_18.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\non_hibiscus_expanded_rounded_ivy_23.jpg,.jpg,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\other_leaf_maple.png,.png,Dataset,False,False,True,False,False
+dataset\Non-hibiscus\other_leaf_rose.png,.png,Dataset,False,False,True,False,False
+dataset\nutrient_development\metadata.csv,.csv,Dataset,False,False,True,False,False
+dataset\nutrient_development\metadata_template.csv,.csv,Dataset,False,False,True,False,False
+dataset\real_world_test\real_dried_01.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\real_world_test\real_dried_02.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\real_world_test\real_dried_03.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\real_world_test\real_dried_04.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\real_world_test\real_healthy_01.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\real_world_test\real_healthy_02.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\real_world_test\real_healthy_03.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\real_world_test\real_healthy_04.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\real_world_test\real_non_hibiscus_01.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\real_world_test\real_non_hibiscus_02.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\real_world_test\real_non_hibiscus_03.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\real_world_test\real_pale_01.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\real_world_test\real_pale_02.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\real_world_test\real_pale_03.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\real_world_test\real_pale_04.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\test\hibiscus1.jpeg,.jpeg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\test\dried\dried_test_01.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\test\dried\dried_test_02.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\test\dried\dried_test_03.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\test\dried\dried_test_04.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\test\dried\dried_test_05.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\test\healthy\healthy_test_01.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\test\healthy\healthy_test_02.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\test\healthy\healthy_test_03.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\test\healthy\healthy_test_04.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\test\healthy\healthy_test_05.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\test\pale\pale_test_01.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\test\pale\pale_test_02.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\test\pale\pale_test_03.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\test\pale\pale_test_04.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\test\pale\pale_test_05.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\train\dried\dried_train_01.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\dried\dried_train_02.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\dried\dried_train_03.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\dried\dried_train_04.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\dried\dried_train_05.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\dried\dried_train_06.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\dried\dried_train_07.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\dried\dried_train_08.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\dried\dried_train_09.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\dried\dried_train_10.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\dried\dried_train_11.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\dried\dried_train_12.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\dried\dried_train_13.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\dried\dried_train_14.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\dried\dried_train_15.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\dried\dried_train_16.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\dried\dried_train_17.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\dried\dried_train_18.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\healthy\healthy_train_01.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\healthy\healthy_train_02.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\healthy\healthy_train_03.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\healthy\healthy_train_04.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\healthy\healthy_train_05.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\healthy\healthy_train_06.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\healthy\healthy_train_07.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\healthy\healthy_train_08.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\healthy\healthy_train_09.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\healthy\healthy_train_10.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\healthy\healthy_train_11.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\healthy\healthy_train_12.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\healthy\healthy_train_13.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\healthy\healthy_train_14.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\healthy\healthy_train_15.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\healthy\healthy_train_16.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\healthy\healthy_train_17.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\healthy\healthy_train_18.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\pale\pale_train_01.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\pale\pale_train_02.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\pale\pale_train_03.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\pale\pale_train_04.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\pale\pale_train_05.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\pale\pale_train_06.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\pale\pale_train_07.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\pale\pale_train_08.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\pale\pale_train_09.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\pale\pale_train_10.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\pale\pale_train_11.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\pale\pale_train_12.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\pale\pale_train_13.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\pale\pale_train_14.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\pale\pale_train_15.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\pale\pale_train_16.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\pale\pale_train_17.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\train\pale\pale_train_18.jpg,.jpg,Dataset; Training/Augmentation,True,False,True,False,False
+dataset\val\dried\dried_val_01.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\val\dried\dried_val_02.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\val\dried\dried_val_03.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\val\dried\dried_val_04.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\val\healthy\healthy_val_01.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\val\healthy\healthy_val_02.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\val\healthy\healthy_val_03.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\val\healthy\healthy_val_04.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\val\pale\pale_val_01.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\val\pale\pale_val_02.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\val\pale\pale_val_03.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+dataset\val\pale\pale_val_04.jpg,.jpg,Dataset; Evaluation/Audit,False,False,True,False,True
+docs\nutrient_dataset_truth_audit.md,.md,Dataset; Evaluation/Audit,False,False,True,False,True
+docs\nutrient_data_collection_guide.md,.md,Infrastructure/Doc,False,False,False,False,False
+docs\nutrient_ground_truth_protocol.md,.md,Infrastructure/Doc,False,False,False,False,False
+docs\nutrient_research_plan.md,.md,Infrastructure/Doc,False,False,False,False,False
+Identification\identify.py,.py,Inference,False,True,False,False,False
+Identification\train_model.py,.py,Model/Weights; Training/Augmentation,True,False,False,True,False
+Identification\verify_classifier.py,.py,Infrastructure/Doc,False,False,False,False,False
+Identification\Features\colour_analysis.py,.py,Infrastructure/Doc,False,False,False,False,False
+Identification\Features\health_feature_extractor.py,.py,Infrastructure/Doc,False,False,False,False,False
+Identification\Features\hibiscus_identifier.py,.py,Infrastructure/Doc,False,False,False,False,False
+Identification\Features\margin_analysis.py,.py,Infrastructure/Doc,False,False,False,False,False
+Identification\Features\nutrient_feature_extractor.py,.py,Infrastructure/Doc,False,False,False,False,False
+Identification\Features\severity_analyzer.py,.py,Infrastructure/Doc,False,False,False,False,False
+Identification\Features\shape_analysis.py,.py,Infrastructure/Doc,False,False,False,False,False
+Identification\Features\texture_analysis.py,.py,Infrastructure/Doc,False,False,False,False,False
+Identification\Features\train_identifier.py,.py,Training/Augmentation,True,False,False,False,False
+Identification\Features\vein_analysis.py,.py,Infrastructure/Doc,False,False,False,False,False
+Identification\Features\vein_architecture.py,.py,Infrastructure/Doc,False,False,False,False,False
+Identification\Features\models\hibiscus_classifier.pkl,.pkl,Model/Weights,False,False,False,True,False
+Identification\Features\output\21_shape_analysis\shape_analysis.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+Identification\Features\output\21_shape_analysis\shape_features.csv,.csv,Infrastructure/Doc,False,False,False,False,False
+ImagePreprocessing\preprocessing.py,.py,Infrastructure/Doc,False,False,False,False,False
+model\best_health_feature_model.pkl,.pkl,Model/Weights,False,False,False,True,False
+model\best_health_model.pth,.pth,Model/Weights,False,False,False,True,False
+model\best_health_model_augmented.pth,.pth,Model/Weights; Training/Augmentation,True,False,False,True,False
+model\best_phase2_health_model.pkl,.pkl,Model/Weights,False,False,False,True,False
+model\compare_stage2_models.py,.py,Model/Weights,False,False,False,True,False
+model\evaluate.py,.py,Model/Weights; Inference; Evaluation/Audit,False,True,False,True,True
+model\evaluate_health_feature_test.py,.py,Model/Weights; Inference; Evaluation/Audit,False,True,False,True,True
+model\evaluate_nutrient_test.py,.py,Model/Weights; Inference; Evaluation/Audit,False,True,False,True,True
+model\evaluate_phase2_health_test.py,.py,Model/Weights; Inference; Evaluation/Audit,False,True,False,True,True
+model\evaluate_real_world.py,.py,Model/Weights; Inference; Evaluation/Audit,False,True,False,True,True
+model\evaluate_real_world_health.py,.py,Model/Weights; Inference; Evaluation/Audit,False,True,False,True,True
+model\final_real_world_model_comparison.py,.py,Model/Weights; Evaluation/Audit,False,False,False,True,True
+model\health_feature_names.json,.json,Model/Weights,False,False,False,True,False
+model\health_feature_scaler.pkl,.pkl,Model/Weights,False,False,False,True,False
+model\health_model.py,.py,Model/Weights,False,False,False,True,False
+model\phase2_health_feature_names.json,.json,Model/Weights,False,False,False,True,False
+model\phase2_health_scaler.pkl,.pkl,Model/Weights,False,False,False,True,False
+model\predict.py,.py,Model/Weights; Inference,False,True,False,True,False
+model\train_augmented_health_classifier.py,.py,Model/Weights; Training/Augmentation,True,False,False,True,False
+model\train_health_classifier.py,.py,Model/Weights; Training/Augmentation,True,False,False,True,False
+model\train_health_feature_classifier.py,.py,Model/Weights; Training/Augmentation,True,False,False,True,False
+model\train_nutrient_classifier.py,.py,Model/Weights; Training/Augmentation,True,False,False,True,False
+model\train_phase2_health_classifier.py,.py,Model/Weights; Training/Augmentation,True,False,False,True,False
+output\10_refined_leaf.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\11_binary_mask.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\12_adaptive_threshold.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\13_tophat.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\14_opening.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\15_closing.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\16_vein_enhancement.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\17_skeleton.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\18_vein_overlay.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\19_leaf_contour.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\1_original.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\20_final_leaf.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\2_quality_assessment.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\3_resized.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\4_lab.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\5_clahe.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\6_bilateral.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\7_roi.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\8_grabcut.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\9_largest_leaf.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+output\identification_log.csv,.csv,Infrastructure/Doc,False,False,False,False,False
+outputs\augmentation_metadata.csv,.csv,Training/Augmentation,True,False,False,False,False
+outputs\augmentation_preview.png,.png,Training/Augmentation,True,False,False,False,False
+outputs\augmented_mobilenet_training_curves.png,.png,Training/Augmentation,True,False,False,False,False
+outputs\classification_report.txt,.txt,Evaluation/Audit,False,False,False,False,True
+outputs\confusion_matrix.png,.png,Infrastructure/Doc,False,False,False,False,False
+outputs\feature_importance.csv,.csv,Infrastructure/Doc,False,False,False,False,False
+outputs\final_feature_model_test_comparison.csv,.csv,Model/Weights; Evaluation/Audit,False,False,False,True,True
+outputs\final_pipeline_predictions.csv,.csv,Inference,False,True,False,False,False
+outputs\final_prediction_log.csv,.csv,Inference,False,True,False,False,False
+outputs\final_real_world_augmented_mobilenet_cm.png,.png,Training/Augmentation,True,False,False,False,False
+outputs\final_real_world_feature_model_cm.png,.png,Model/Weights,False,False,False,True,False
+outputs\final_real_world_model_comparison.csv,.csv,Model/Weights; Evaluation/Audit,False,False,False,True,True
+outputs\final_real_world_model_predictions.csv,.csv,Model/Weights; Inference,False,True,False,True,False
+outputs\final_real_world_original_mobilenet_cm.png,.png,Infrastructure/Doc,False,False,False,False,False
+outputs\final_stage2_model_comparison.csv,.csv,Model/Weights; Evaluation/Audit,False,False,False,True,True
+outputs\final_stage2_test_predictions.csv,.csv,Inference; Evaluation/Audit,False,True,False,False,True
+outputs\generalization_comparison.csv,.csv,Evaluation/Audit,False,False,False,False,True
+outputs\health_features_test.csv,.csv,Evaluation/Audit,False,False,False,False,True
+outputs\health_features_train.csv,.csv,Training/Augmentation,True,False,False,False,False
+outputs\health_features_val.csv,.csv,Evaluation/Audit,False,False,False,False,True
+outputs\health_feature_model_comparison.csv,.csv,Model/Weights; Evaluation/Audit,False,False,False,True,True
+outputs\health_feature_test_Model_A_confusion_matrix.png,.png,Model/Weights; Evaluation/Audit,False,False,False,True,True
+outputs\health_feature_test_Model_A_report.txt,.txt,Model/Weights; Evaluation/Audit,False,False,False,True,True
+outputs\health_feature_test_Model_B_confusion_matrix.png,.png,Model/Weights; Evaluation/Audit,False,False,False,True,True
+outputs\health_feature_test_Model_B_report.txt,.txt,Model/Weights; Evaluation/Audit,False,False,False,True,True
+outputs\health_feature_test_Model_C_confusion_matrix.png,.png,Model/Weights; Evaluation/Audit,False,False,False,True,True
+outputs\health_feature_test_Model_C_report.txt,.txt,Model/Weights; Evaluation/Audit,False,False,False,True,True
+outputs\health_feature_test_predictions.csv,.csv,Inference; Evaluation/Audit,False,True,False,False,True
+outputs\nutrient_augmentation_metadata.csv,.csv,Training/Augmentation,True,False,False,False,False
+outputs\nutrient_augmentation_preview.png,.png,Training/Augmentation,True,False,False,False,False
+outputs\nutrient_augmentation_report.csv,.csv,Training/Augmentation; Evaluation/Audit,True,False,False,False,True
+outputs\nutrient_dataset_quality_report.csv,.csv,Dataset; Evaluation/Audit,False,False,True,False,True
+outputs\nutrient_features_test.csv,.csv,Evaluation/Audit,False,False,False,False,True
+outputs\nutrient_features_train.csv,.csv,Training/Augmentation,True,False,False,False,False
+outputs\nutrient_features_val.csv,.csv,Evaluation/Audit,False,False,False,False,True
+outputs\nutrient_test_confusion_matrix.png,.png,Evaluation/Audit,False,False,False,False,True
+outputs\nutrient_test_predictions.csv,.csv,Inference; Evaluation/Audit,False,True,False,False,True
+outputs\nutrient_test_report.txt,.txt,Evaluation/Audit,False,False,False,False,True
+outputs\phase2_dataset_report.csv,.csv,Dataset; Evaluation/Audit,False,False,True,False,True
+outputs\phase2_dataset_report.txt,.txt,Dataset; Evaluation/Audit,False,False,True,False,True
+outputs\phase2_health_features_test.csv,.csv,Evaluation/Audit,False,False,False,False,True
+outputs\phase2_health_features_train.csv,.csv,Training/Augmentation,True,False,False,False,False
+outputs\phase2_health_features_val.csv,.csv,Evaluation/Audit,False,False,False,False,True
+outputs\phase2_model_comparison.csv,.csv,Model/Weights; Evaluation/Audit,False,False,False,True,True
+outputs\phase2_test_confusion_matrix.png,.png,Evaluation/Audit,False,False,False,False,True
+outputs\phase2_test_predictions.csv,.csv,Inference; Evaluation/Audit,False,True,False,False,True
+outputs\phase2_test_report.txt,.txt,Evaluation/Audit,False,False,False,False,True
+outputs\phase2_training_report.txt,.txt,Training/Augmentation; Evaluation/Audit,True,False,False,False,True
+outputs\phase2_validation_confusion_matrix.png,.png,Evaluation/Audit,False,False,False,False,True
+outputs\prediction_features.csv,.csv,Inference,False,True,False,False,False
+outputs\real_world_classification_report.txt,.txt,Evaluation/Audit,False,False,False,False,True
+outputs\real_world_confusion_matrix.png,.png,Infrastructure/Doc,False,False,False,False,False
+outputs\real_world_health_confusion_matrix.png,.png,Infrastructure/Doc,False,False,False,False,False
+outputs\real_world_health_predictions.csv,.csv,Inference,False,True,False,False,False
+outputs\real_world_predictions.csv,.csv,Inference,False,True,False,False,False
+outputs\test_augmented_mobilenet_confusion_matrix.png,.png,Training/Augmentation; Evaluation/Audit,True,False,False,False,True
+outputs\test_augmented_mobilenet_report.txt,.txt,Training/Augmentation; Evaluation/Audit,True,False,False,False,True
+outputs\test_feature_model_confusion_matrix.png,.png,Model/Weights; Evaluation/Audit,False,False,False,True,True
+outputs\test_feature_model_report.txt,.txt,Model/Weights; Evaluation/Audit,False,False,False,True,True
+outputs\test_original_mobilenet_confusion_matrix.png,.png,Evaluation/Audit,False,False,False,False,True
+outputs\test_original_mobilenet_report.txt,.txt,Evaluation/Audit,False,False,False,False,True
+outputs\test_predictions.csv,.csv,Inference; Evaluation/Audit,False,True,False,False,True
+outputs\training_curves.png,.png,Training/Augmentation,True,False,False,False,False
+outputs\health_features\dried_1_original.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\dried_2_segmented_leaf.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\dried_3_leaf_mask.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\dried_4_vein_mask.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\dried_5_vein_skeleton.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\dried_6_spatial_regions.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\dried_7_vein_overlay.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\healthy_1_original.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\healthy_2_segmented_leaf.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\healthy_3_leaf_mask.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\healthy_4_vein_mask.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\healthy_5_vein_skeleton.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\healthy_6_spatial_regions.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\healthy_7_vein_overlay.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\pale_1_original.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\pale_2_segmented_leaf.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\pale_3_leaf_mask.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\pale_4_vein_mask.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\pale_5_vein_skeleton.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\pale_6_spatial_regions.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False
+outputs\health_features\pale_7_vein_overlay.jpg,.jpg,Infrastructure/Doc,False,False,False,False,False

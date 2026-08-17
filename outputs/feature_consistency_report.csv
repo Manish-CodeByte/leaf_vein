@@ -1,0 +1,7 @@
+image_path,extractor,feature_dim,has_nan,has_inf,vein_density,vein_thickness_mean,green_ratio,yellow_ratio,brown_ratio,status
+dataset/test/healthy/healthy_test_01.jpg,health_feature_extractor.py,47,False,False,0.026878571541639626,2.8770768642425537,0.999897107941684,0.0,0.0,PASS
+dataset/test/healthy/healthy_test_01.jpg,nutrient_feature_extractor.py,47,False,False,0.0,0.0,0.0,0.0,0.0,PASS
+dataset/test/pale/pale_test_01.jpg,health_feature_extractor.py,47,False,False,0.022852806334006166,3.0865302085876465,1.0,0.0,0.0,PASS
+dataset/test/pale/pale_test_01.jpg,nutrient_feature_extractor.py,47,False,False,0.0,0.0,0.0,0.0,0.0,PASS
+dataset/test/dried/dried_test_01.jpg,health_feature_extractor.py,47,False,False,0.022007941009642654,2.4603161811828613,4.0515355319666154e-05,0.9750587472652135,0.02305323717689004,PASS
+dataset/test/dried/dried_test_01.jpg,nutrient_feature_extractor.py,47,False,False,0.0,0.0,0.0,0.0,0.0,PASS

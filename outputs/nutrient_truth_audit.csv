@@ -1,0 +1,6 @@
+class_name,physical_image_count,metadata_row_count,unique_independent_plants,high_quality_ground_truth,medium_quality_ground_truth,low_quality_ground_truth,invalid_simulated_ground_truth,training_readiness_status
+healthy,0,0,0,0,0,0,0,INSUFFICIENT DATA
+nitrogen_deficient,0,0,0,0,0,0,0,INSUFFICIENT DATA
+phosphorus_deficient,0,0,0,0,0,0,0,INSUFFICIENT DATA
+potassium_deficient,0,0,0,0,0,0,0,INSUFFICIENT DATA
+iron_deficient,0,0,0,0,0,0,0,INSUFFICIENT DATA

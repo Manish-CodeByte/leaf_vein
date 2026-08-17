@@ -1,0 +1,28 @@
+==================================================
+PHASE 2 — DERIVED BINARY HEALTH DATASET REPORT
+==================================================
+
+MAPPING RULES:
+  dataset/train/healthy/* -> healthy
+  dataset/train/pale/*    -> unhealthy
+  dataset/train/dried/*   -> unhealthy
+  (Same mapping applied to val and test)
+
+DATASET BREAKDOWN BY SPLIT:
+  Train Split      : 54 images (18 healthy, 36 unhealthy)
+  Validation Split : 12 images (4 healthy, 8 unhealthy)
+  Test Split       : 15 images (5 healthy, 10 unhealthy)
+  Total Dataset    : 81 images (27 healthy, 54 unhealthy)
+
+CLASS BALANCE RATIO (Healthy : Unhealthy):
+  Train      : 1 : 2.00
+  Validation : 1 : 2.00
+  Test       : 1 : 2.00
+  Overall    : 1 : 2.00
+
+NON-MUTATION VERIFICATION:
+  dataset/train/          : 100% Unmodified
+  dataset/val/            : 100% Unmodified
+  dataset/test/           : 100% Unmodified
+  dataset/real_world_test/: 100% Unmodified (0 images copied)
+==================================================

@@ -1,0 +1,7 @@
+==================================================
+PHASE 3 — NUTRIENT CLASSIFIER TEST EVALUATION REPORT
+==================================================
+
+STATUS: CANNOT BE COMPLETED YET (0 PHYSICAL TEST IMAGES AVAILABLE)
+Reason: Awaiting real nutrient-labelled physical leaf photos in dataset/nutrient_development/.
+==================================================

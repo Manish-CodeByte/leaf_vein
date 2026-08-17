@@ -1,0 +1,6 @@
+class,original_images,augmented_images,total_available
+healthy,0,0,0
+nitrogen_deficient,0,0,0
+phosphorus_deficient,0,0,0
+potassium_deficient,0,0,0
+iron_deficient,0,0,0

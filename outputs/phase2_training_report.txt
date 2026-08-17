@@ -1,0 +1,26 @@
+==================================================
+PHASE 2 — BINARY HEALTH CLASSIFIER TRAINING REPORT
+==================================================
+
+SELECTED BEST MODEL KEY : Logistic Regression | Model A (Shape+Colour+Texture)
+SELECTED FEATURE COUNT  : 39 features
+VAL ACCURACY            : 100.00%
+VAL MACRO PRECISION     : 1.0000
+VAL MACRO RECALL        : 1.0000
+VAL MACRO F1-SCORE      : 1.0000
+
+CLASSIFICATION REPORT:
+              precision    recall  f1-score   support
+
+     healthy     1.0000    1.0000    1.0000         4
+   unhealthy     1.0000    1.0000    1.0000         8
+
+    accuracy                         1.0000        12
+   macro avg     1.0000    1.0000    1.0000        12
+weighted avg     1.0000    1.0000    1.0000        12
+
+CONFUSION MATRIX:
+[[4 0]
+ [0 8]]
+
+==================================================

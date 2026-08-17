@@ -1,0 +1,29 @@
+==================================================
+PART B — DEPENDENCY & ENVIRONMENT AUDIT
+==================================================
+Python Executable: C:\Users\DELL\AppData\Local\Programs\Python\Python310\python.exe
+Python Version: 3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]
+--------------------------------------------------
+PACKAGE IMPORT STATUS & VERSIONS:
+  [OK] torch          : Version 2.13.0+cpu
+  [OK] torchvision    : Version 0.28.0+cpu
+  [OK] cv2            : Version 4.8.0
+  [OK] numpy          : Version 1.26.4
+  [OK] pandas         : Version 2.3.3
+  [OK] sklearn        : Version 1.7.2
+  [OK] PIL            : Version 10.3.0
+  [OK] joblib         : Version 1.5.3
+  [OK] skimage        : Version 0.25.2
+  [OK] matplotlib     : Version 3.10.9
+  [OK] seaborn        : Version 0.13.2
+  [OK] scipy          : Version 1.15.3
+--------------------------------------------------
+PROJECT MODULE IMPORT TESTS:
+  [OK] Module ImagePreprocessing.preprocessing
+  [OK] Module Identification.identify
+  [OK] Module Identification.Features.health_feature_extractor
+  [OK] Module Identification.Features.nutrient_feature_extractor
+  [OK] Module Identification.Features.severity_analyzer
+  [OK] Module recommendation_engine
+  [OK] Module predict_unified_pipeline
+==================================================
